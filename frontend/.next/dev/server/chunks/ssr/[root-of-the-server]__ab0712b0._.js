@@ -1,0 +1,981 @@
+module.exports = [
+"[externals]/next/dist/compiled/next-server/app-page-turbo.runtime.dev.js [external] (next/dist/compiled/next-server/app-page-turbo.runtime.dev.js, cjs)", ((__turbopack_context__, module, exports) => {
+
+const mod = __turbopack_context__.x("next/dist/compiled/next-server/app-page-turbo.runtime.dev.js", () => require("next/dist/compiled/next-server/app-page-turbo.runtime.dev.js"));
+
+module.exports = mod;
+}),
+"[project]/app/disease/page.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "default",
+    ()=>DiseaseDetectionPage
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$upload$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Upload$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/upload.js [app-ssr] (ecmascript) <export default as Upload>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$x$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__X$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/x.js [app-ssr] (ecmascript) <export default as X>");
+'use client';
+;
+;
+;
+function DiseaseDetectionPage() {
+    const [uploadedImage, setUploadedImage] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(null);
+    const [annotatedImage, setAnnotatedImage] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(null);
+    const [uploadedFile, setUploadedFile] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(null);
+    const [isDragging, setIsDragging] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(false);
+    const [isAnalyzing, setIsAnalyzing] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(false);
+    const [showResult, setShowResult] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(false);
+    const [loaderMessage, setLoaderMessage] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(0);
+    const [selectedDisease, setSelectedDisease] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(null);
+    const loaderMessages = [
+        "🔬 Examining those suspicious spots...",
+        "🌿 Consulting our plant doctor AI...",
+        "🤖 Running 47 different disease algorithms...",
+        "🧪 Testing for fungal conspiracies...",
+        "📊 Crunching pixels like a salad...",
+        "🎯 Zeroing in on the culprit...",
+        "🔍 Looking for tiny troublemakers...",
+        "🌱 Almost there! Plants can't hide from us...",
+        "💚 Your crop's health report is loading...",
+        "✨ Finalizing the diagnosis..."
+    ];
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
+        let interval;
+        if (isAnalyzing) {
+            interval = setInterval(()=>{
+                setLoaderMessage((prev)=>(prev + 1) % loaderMessages.length);
+            }, 2000);
+        }
+        return ()=>clearInterval(interval);
+    }, [
+        isAnalyzing
+    ]);
+    /* ---------------- FILE HANDLING ---------------- */ const handleImageUpload = (file)=>{
+        setUploadedFile(file);
+        const reader = new FileReader();
+        reader.onload = (e)=>{
+            setUploadedImage(e.target?.result);
+            setAnnotatedImage(null);
+            setShowResult(false);
+        };
+        reader.readAsDataURL(file);
+    };
+    const handleFileSelect = (e)=>{
+        if (e.target.files?.[0]) {
+            handleImageUpload(e.target.files[0]);
+        }
+    };
+    const handleDragOver = (e)=>{
+        e.preventDefault();
+        setIsDragging(true);
+    };
+    const handleDragLeave = ()=>setIsDragging(false);
+    const handleDrop = (e)=>{
+        e.preventDefault();
+        setIsDragging(false);
+        if (e.dataTransfer.files[0]) {
+            handleImageUpload(e.dataTransfer.files[0]);
+        }
+    };
+    /* ---------------- API CALL ---------------- */ const analyzeImage = async ()=>{
+        if (!uploadedFile) return;
+        setIsAnalyzing(true);
+        setShowResult(false);
+        setLoaderMessage(0);
+        try {
+            const formData = new FormData();
+            formData.append("file", uploadedFile);
+            const res = await fetch("http://localhost:8000/disease", {
+                method: "POST",
+                body: formData
+            });
+            if (!res.ok) throw new Error("API failed");
+            const data = await res.json();
+            setAnnotatedImage(`data:image/jpeg;base64,${data.image_base64}`);
+            setShowResult(true);
+        } catch (err) {
+            console.error(err);
+            alert("Disease detection failed");
+        } finally{
+            setIsAnalyzing(false);
+        }
+    };
+    const removeImage = ()=>{
+        setUploadedImage(null);
+        setAnnotatedImage(null);
+        setUploadedFile(null);
+        setShowResult(false);
+        setIsAnalyzing(false);
+    };
+    /* ---------------- UI ---------------- */ return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        className: "min-h-screen bg-gradient-to-br from-green-950 via-green-900 to-green-950",
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
+            className: "relative max-w-7xl mx-auto px-4 py-8",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "bg-white/5 rounded-3xl p-8 border border-green-500/20",
+                children: [
+                    !uploadedImage ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        onDragOver: handleDragOver,
+                        onDragLeave: handleDragLeave,
+                        onDrop: handleDrop,
+                        className: `border-4 border-dashed rounded-3xl p-12 text-center cursor-pointer ${isDragging ? 'border-green-500 bg-green-500/10' : 'border-green-500/30'}`,
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                type: "file",
+                                accept: "image/*",
+                                onChange: handleFileSelect,
+                                className: "absolute inset-0 opacity-0"
+                            }, void 0, false, {
+                                fileName: "[project]/app/disease/page.tsx",
+                                lineNumber: 141,
+                                columnNumber: 15
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$upload$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Upload$3e$__["Upload"], {
+                                className: "mx-auto w-16 h-16 text-green-400"
+                            }, void 0, false, {
+                                fileName: "[project]/app/disease/page.tsx",
+                                lineNumber: 147,
+                                columnNumber: 15
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                className: "text-white mt-4 text-xl",
+                                children: "Drop or select image"
+                            }, void 0, false, {
+                                fileName: "[project]/app/disease/page.tsx",
+                                lineNumber: 148,
+                                columnNumber: 15
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/app/disease/page.tsx",
+                        lineNumber: 133,
+                        columnNumber: 13
+                    }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "relative",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                                src: annotatedImage || uploadedImage,
+                                className: "w-full h-96 object-cover rounded-2xl"
+                            }, void 0, false, {
+                                fileName: "[project]/app/disease/page.tsx",
+                                lineNumber: 152,
+                                columnNumber: 15
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                onClick: removeImage,
+                                className: "absolute top-4 right-4 bg-red-600 p-2 rounded-full",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$x$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__X$3e$__["X"], {}, void 0, false, {
+                                    fileName: "[project]/app/disease/page.tsx",
+                                    lineNumber: 161,
+                                    columnNumber: 17
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "[project]/app/disease/page.tsx",
+                                lineNumber: 157,
+                                columnNumber: 15
+                            }, this),
+                            !isAnalyzing && !showResult && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                onClick: analyzeImage,
+                                className: "absolute bottom-4 left-1/2 -translate-x-1/2 px-6 py-3 bg-green-600 rounded-full text-white",
+                                children: "Analyze Image"
+                            }, void 0, false, {
+                                fileName: "[project]/app/disease/page.tsx",
+                                lineNumber: 165,
+                                columnNumber: 17
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/app/disease/page.tsx",
+                        lineNumber: 151,
+                        columnNumber: 13
+                    }, this),
+                    isAnalyzing && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "mt-6 text-center text-green-300 text-xl",
+                        children: loaderMessages[loaderMessage]
+                    }, void 0, false, {
+                        fileName: "[project]/app/disease/page.tsx",
+                        lineNumber: 177,
+                        columnNumber: 13
+                    }, this),
+                    showResult && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "mt-6 p-6 bg-red-500/20 rounded-xl",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                                className: "text-2xl font-bold text-white",
+                                children: "Disease Detected"
+                            }, void 0, false, {
+                                fileName: "[project]/app/disease/page.tsx",
+                                lineNumber: 185,
+                                columnNumber: 15
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                className: "text-green-200",
+                                children: "Annotated image shown above"
+                            }, void 0, false, {
+                                fileName: "[project]/app/disease/page.tsx",
+                                lineNumber: 186,
+                                columnNumber: 15
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/app/disease/page.tsx",
+                        lineNumber: 184,
+                        columnNumber: 13
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/app/disease/page.tsx",
+                lineNumber: 130,
+                columnNumber: 9
+            }, this)
+        }, void 0, false, {
+            fileName: "[project]/app/disease/page.tsx",
+            lineNumber: 127,
+            columnNumber: 7
+        }, this)
+    }, void 0, false, {
+        fileName: "[project]/app/disease/page.tsx",
+        lineNumber: 123,
+        columnNumber: 5
+    }, this);
+} // 'use client';
+ // import React, { useState, useEffect } from 'react';
+ // import { Upload, Camera, X, CheckCircle, AlertTriangle, Info, Leaf, Bug, Droplets, Sun, Wind, TrendingUp, Shield } from 'lucide-react';
+ // export default function DiseaseDetectionPage() {
+ //   const [uploadedImage, setUploadedImage] = useState<string | null>(null);
+ //   const [isDragging, setIsDragging] = useState(false);
+ //   const [isAnalyzing, setIsAnalyzing] = useState(false);
+ //   const [showResult, setShowResult] = useState(false);
+ //   const [loaderMessage, setLoaderMessage] = useState(0);
+ //   const [selectedDisease, setSelectedDisease] = useState<number | null>(null);
+ //   const loaderMessages = [
+ //     "🔬 Examining those suspicious spots...",
+ //     "🌿 Consulting our plant doctor AI...",
+ //     "🤖 Running 47 different disease algorithms...",
+ //     "🧪 Testing for fungal conspiracies...",
+ //     "📊 Crunching pixels like a salad...",
+ //     "🎯 Zeroing in on the culprit...",
+ //     "🔍 Looking for tiny troublemakers...",
+ //     "🌱 Almost there! Plants can't hide from us...",
+ //     "💚 Your crop's health report is loading...",
+ //     "✨ Finalizing the diagnosis..."
+ //   ];
+ //   const diseaseInfo = [
+ //     {
+ //       name: "Tomato Late Blight",
+ //       severity: "High",
+ //       icon: Bug,
+ //       color: "red",
+ //       description: "A devastating disease caused by Phytophthora infestans that can destroy entire tomato crops within days.",
+ //       symptoms: ["Dark brown spots on leaves", "White fungal growth on undersides", "Rotting fruits", "Rapid leaf death"],
+ //       causes: ["High humidity", "Cool temperatures (15-20°C)", "Poor air circulation", "Infected plant debris"],
+ //       treatment: ["Remove infected plants immediately", "Apply copper-based fungicides", "Improve air circulation", "Use resistant varieties"],
+ //       prevention: ["Plant resistant varieties", "Space plants properly", "Water in morning", "Remove plant debris"]
+ //     },
+ //     {
+ //       name: "Wheat Rust",
+ //       severity: "Medium",
+ //       icon: Wind,
+ //       color: "orange",
+ //       description: "A fungal disease that appears as orange-brown pustules on wheat leaves and stems, reducing yield significantly.",
+ //       symptoms: ["Orange-brown pustules on leaves", "Yellow halos around spots", "Premature leaf death", "Reduced grain quality"],
+ //       causes: ["Wind-borne spores", "Moderate temperatures", "High humidity", "Dense planting"],
+ //       treatment: ["Apply fungicides early", "Remove volunteer wheat", "Use resistant varieties", "Monitor regularly"],
+ //       prevention: ["Crop rotation", "Early planting", "Resistant cultivars", "Remove crop residue"]
+ //     },
+ //     {
+ //       name: "Rice Blast",
+ //       severity: "High",
+ //       icon: Droplets,
+ //       color: "purple",
+ //       description: "One of the most destructive rice diseases worldwide, caused by Magnaporthe oryzae fungus.",
+ //       symptoms: ["Diamond-shaped lesions", "Gray-white centers", "Brown margins", "Leaf and neck infection"],
+ //       causes: ["High nitrogen fertilization", "Prolonged leaf wetness", "Dense planting", "Susceptible varieties"],
+ //       treatment: ["Fungicide application", "Adjust nitrogen levels", "Drain fields periodically", "Remove infected plants"],
+ //       prevention: ["Use resistant varieties", "Balanced fertilization", "Proper water management", "Seed treatment"]
+ //     },
+ //     {
+ //       name: "Corn Leaf Blight",
+ //       severity: "Medium",
+ //       icon: Leaf,
+ //       color: "yellow",
+ //       description: "Fungal disease causing elongated lesions on corn leaves, reducing photosynthesis and yield.",
+ //       symptoms: ["Long tan lesions on leaves", "Gray-green wavy margins", "Lower leaves affected first", "Reduced ear development"],
+ //       causes: ["Warm humid weather", "Infected crop residue", "Overhead irrigation", "Susceptible hybrids"],
+ //       treatment: ["Apply foliar fungicides", "Remove infected debris", "Improve drainage", "Use resistant hybrids"],
+ //       prevention: ["Crop rotation (2-3 years)", "Till crop residue", "Plant resistant hybrids", "Avoid overhead irrigation"]
+ //     },
+ //     {
+ //       name: "Potato Early Blight",
+ //       severity: "Low",
+ //       icon: Sun,
+ //       color: "green",
+ //       description: "A common fungal disease affecting potatoes, characterized by concentric ring patterns on leaves.",
+ //       symptoms: ["Target-like spots on leaves", "Yellow halos", "Stem lesions", "Tuber infections"],
+ //       causes: ["Stressed plants", "Poor nutrition", "Water stress", "Warm temperatures"],
+ //       treatment: ["Regular fungicide sprays", "Remove infected foliage", "Ensure adequate nutrition", "Proper irrigation"],
+ //       prevention: ["Crop rotation", "Adequate fertilization", "Resistant varieties", "Proper spacing"]
+ //     },
+ //     {
+ //       name: "Powdery Mildew",
+ //       severity: "Low",
+ //       icon: Shield,
+ //       color: "blue",
+ //       description: "A widespread fungal disease creating white powdery coating on leaves of many crops.",
+ //       symptoms: ["White powdery coating", "Distorted leaves", "Stunted growth", "Reduced yield"],
+ //       causes: ["Moderate temperatures", "High humidity", "Poor air flow", "Shaded conditions"],
+ //       treatment: ["Sulfur or neem oil sprays", "Improve air circulation", "Remove infected parts", "Bicarbonate solutions"],
+ //       prevention: ["Resistant varieties", "Proper spacing", "Avoid overhead watering", "Prune for airflow"]
+ //     }
+ //   ];
+ //   useEffect(() => {
+ //     let interval: NodeJS.Timeout;
+ //     if (isAnalyzing) {
+ //       interval = setInterval(() => {
+ //         setLoaderMessage((prev) => (prev + 1) % loaderMessages.length);
+ //       }, 2000);
+ //     }
+ //     return () => clearInterval(interval);
+ //   }, [isAnalyzing]);
+ //   const handleDragOver = (e: React.DragEvent) => {
+ //     e.preventDefault();
+ //     setIsDragging(true);
+ //   };
+ //   const handleDragLeave = () => {
+ //     setIsDragging(false);
+ //   };
+ //   const handleDrop = (e: React.DragEvent) => {
+ //     e.preventDefault();
+ //     setIsDragging(false);
+ //     const file = e.dataTransfer.files[0];
+ //     if (file && file.type.startsWith('image/')) {
+ //       handleImageUpload(file);
+ //     }
+ //   };
+ //   const handleFileSelect = (e: React.ChangeEvent<HTMLInputElement>) => {
+ //     const file = e.target.files?.[0];
+ //     if (file) {
+ //       handleImageUpload(file);
+ //     }
+ //   };
+ //   const handleImageUpload = (file: File) => {
+ //     const reader = new FileReader();
+ //     reader.onload = (e) => {
+ //       setUploadedImage(e.target?.result as string);
+ //       analyzeImage();
+ //     };
+ //     reader.readAsDataURL(file);
+ //   };
+ //   const analyzeImage = () => {
+ //     setIsAnalyzing(true);
+ //     setShowResult(false);
+ //     setLoaderMessage(0);
+ //     setTimeout(() => {
+ //       setIsAnalyzing(false);
+ //       setShowResult(true);
+ //     }, 5000);
+ //   };
+ //   const removeImage = () => {
+ //     setUploadedImage(null);
+ //     setShowResult(false);
+ //     setIsAnalyzing(false);
+ //   };
+ //   const getSeverityColor = (severity: string) => {
+ //     switch (severity) {
+ //       case 'High': return 'text-red-400 bg-red-500/20';
+ //       case 'Medium': return 'text-yellow-400 bg-yellow-500/20';
+ //       case 'Low': return 'text-green-400 bg-green-500/20';
+ //       default: return 'text-gray-400 bg-gray-500/20';
+ //     }
+ //   };
+ //   const getColorClasses = (color: string) => {
+ //     const colors: { [key: string]: string } = {
+ //       red: 'from-red-600 to-red-700',
+ //       orange: 'from-orange-600 to-orange-700',
+ //       purple: 'from-purple-600 to-purple-700',
+ //       yellow: 'from-yellow-600 to-yellow-700',
+ //       green: 'from-green-600 to-green-700',
+ //       blue: 'from-blue-600 to-blue-700'
+ //     };
+ //     return colors[color] || 'from-gray-600 to-gray-700';
+ //   };
+ //   return (
+ //     <div className="min-h-screen bg-gradient-to-br from-green-950 via-green-900 to-green-950">
+ //       {/* Animated Background */}
+ //       <div className="absolute inset-0 overflow-hidden pointer-events-none">
+ //         <div className="absolute top-20 left-10 w-72 h-72 bg-green-500/5 rounded-full blur-3xl animate-pulse"></div>
+ //         <div className="absolute bottom-20 right-10 w-96 h-96 bg-emerald-500/5 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "1s" }}></div>
+ //       </div>
+ //       {/* Header */}
+ //       <header className="sticky top-0 z-50 bg-green-950/80 backdrop-blur-lg border-b border-green-500/20">
+ //         <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+ //           <div className="flex items-center gap-3">
+ //             <div className="w-10 h-10 bg-gradient-to-br from-green-500 to-emerald-500 rounded-full flex items-center justify-center">
+ //               <svg className="w-6 h-6 text-white" viewBox="0 0 100 100" fill="none">
+ //                 <path d="M50 80 Q50 60 35 50 Q20 40 25 25" stroke="currentColor" strokeWidth="4" />
+ //                 <path d="M50 80 Q50 60 65 50 Q80 40 75 25" stroke="currentColor" strokeWidth="4" />
+ //                 <circle cx="50" cy="82" r="8" fill="currentColor" />
+ //               </svg>
+ //             </div>
+ //             <h1 className="text-2xl font-bold text-white">AgriSense</h1>
+ //           </div>
+ //         </div>
+ //       </header>
+ //       {/* Main Content */}
+ //       <main className="relative max-w-7xl mx-auto px-4 py-8">
+ //         {/* Page Title */}
+ //         <div className="text-center mb-12 animate-fadeIn">
+ //           <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-green-500 to-emerald-500 rounded-full mb-6 shadow-2xl animate-bounce-slow">
+ //             <Camera className="w-10 h-10 text-white" />
+ //           </div>
+ //           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">AI Disease Detection</h2>
+ //           <p className="text-green-300 text-xl max-w-2xl mx-auto">
+ //             Upload a photo of your crop and let our AI identify diseases instantly with 94% accuracy
+ //           </p>
+ //         </div>
+ //         <div className="grid lg:grid-cols-2 gap-8">
+ //           {/* Upload Section */}
+ //           <div className="space-y-6">
+ //             <div className="bg-white/5 backdrop-blur-sm rounded-3xl shadow-2xl p-8 border border-green-500/20">
+ //               <h3 className="text-2xl font-semibold text-white mb-6 flex items-center gap-3">
+ //                 <Upload className="w-7 h-7 text-green-400" />
+ //                 Upload Crop Image
+ //               </h3>
+ //               {!uploadedImage ? (
+ //                 <div
+ //                   onDragOver={handleDragOver}
+ //                   onDragLeave={handleDragLeave}
+ //                   onDrop={handleDrop}
+ //                   className={`relative border-4 border-dashed rounded-3xl p-12 text-center transition-all duration-300 cursor-pointer group ${
+ //                     isDragging
+ //                       ? 'border-green-500 bg-green-500/10 scale-105'
+ //                       : 'border-green-500/30 hover:border-green-500/60 hover:bg-green-500/5'
+ //                   }`}
+ //                 >
+ //                   <input
+ //                     type="file"
+ //                     accept="image/*"
+ //                     onChange={handleFileSelect}
+ //                     className="absolute inset-0 w-full h-full opacity-0 cursor-pointer"
+ //                   />
+ //                   <div className="space-y-4">
+ //                     <div className="mx-auto w-24 h-24 bg-gradient-to-br from-green-600 to-emerald-600 rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
+ //                       <Upload className="w-12 h-12 text-white animate-bounce" />
+ //                     </div>
+ //                     <div>
+ //                       <p className="text-2xl font-bold text-white mb-2">
+ //                         Drop your image here
+ //                       </p>
+ //                       <p className="text-green-300 mb-4">or click to browse</p>
+ //                       <div className="inline-flex items-center gap-2 text-sm text-green-400/70">
+ //                         <Camera className="w-4 h-4" />
+ //                         <span>Supports: JPG, PNG, WEBP (Max 10MB)</span>
+ //                       </div>
+ //                     </div>
+ //                   </div>
+ //                 </div>
+ //               ) : (
+ //                 <div className="relative group">
+ //                   <img
+ //                     src={uploadedImage}
+ //                     alt="Uploaded crop"
+ //                     className="w-full h-96 object-cover rounded-2xl shadow-lg border-2 border-green-500/30"
+ //                   />
+ //                   <button
+ //                     onClick={removeImage}
+ //                     className="absolute top-4 right-4 p-3 bg-red-600 hover:bg-red-700 text-white rounded-full shadow-lg transform hover:scale-110 transition-all duration-300"
+ //                   >
+ //                     <X className="w-6 h-6" />
+ //                   </button>
+ //                   {!isAnalyzing && !showResult && (
+ //                     <button
+ //                       onClick={analyzeImage}
+ //                       className="absolute bottom-4 left-1/2 transform -translate-x-1/2 px-8 py-4 bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-500 hover:to-emerald-500 text-white font-bold rounded-full shadow-2xl hover:scale-110 transition-all duration-300 flex items-center gap-3"
+ //                     >
+ //                       <Camera className="w-6 h-6" />
+ //                       Analyze Image
+ //                     </button>
+ //                   )}
+ //                 </div>
+ //               )}
+ //               {/* Loader */}
+ //               {isAnalyzing && (
+ //                 <div className="mt-8 p-8 bg-gradient-to-r from-green-600/20 to-emerald-600/20 rounded-2xl border-2 border-green-500/30">
+ //                   <div className="flex flex-col items-center gap-6">
+ //                     <div className="relative">
+ //                       <div className="w-24 h-24 border-8 border-green-500/30 border-t-green-400 rounded-full animate-spin"></div>
+ //                       <div className="absolute inset-0 flex items-center justify-center">
+ //                         <Bug className="w-10 h-10 text-green-400 animate-bounce" />
+ //                       </div>
+ //                     </div>
+ //                     <div className="text-center">
+ //                       <p className="text-2xl font-bold text-green-200 mb-2 animate-fadeIn">
+ //                         {loaderMessages[loaderMessage]}
+ //                       </p>
+ //                       <div className="flex gap-2 justify-center mt-4">
+ //                         {[0, 1, 2].map((i) => (
+ //                           <div
+ //                             key={i}
+ //                             className="w-3 h-3 bg-green-400 rounded-full animate-bounce"
+ //                             style={{ animationDelay: `${i * 0.15}s` }}
+ //                           ></div>
+ //                         ))}
+ //                       </div>
+ //                     </div>
+ //                   </div>
+ //                 </div>
+ //               )}
+ //               {/* Detection Result */}
+ //               {showResult && !isAnalyzing && (
+ //                 <div className="mt-8 p-8 bg-gradient-to-br from-red-600/20 to-orange-600/20 rounded-2xl border-2 border-red-500/30 animate-slideIn">
+ //                   <div className="flex items-start gap-4 mb-6">
+ //                     <div className="p-4 bg-red-600 rounded-2xl">
+ //                       <AlertTriangle className="w-8 h-8 text-white" />
+ //                     </div>
+ //                     <div className="flex-1">
+ //                       <h4 className="text-2xl font-bold text-red-200 mb-2">Disease Detected!</h4>
+ //                       <p className="text-3xl font-extrabold text-white mb-2">Tomato Late Blight</p>
+ //                       <span className="inline-block px-4 py-2 bg-red-500/30 text-red-200 rounded-full font-semibold text-sm border border-red-500/50">
+ //                         Confidence: 94.7%
+ //                       </span>
+ //                     </div>
+ //                   </div>
+ //                   <div className="space-y-3">
+ //                     <div className="flex items-center gap-3 p-4 bg-green-950/50 rounded-xl border border-green-500/20">
+ //                       <CheckCircle className="w-6 h-6 text-green-400" />
+ //                       <span className="text-green-200 font-medium">Immediate action required</span>
+ //                     </div>
+ //                     <div className="flex items-center gap-3 p-4 bg-green-950/50 rounded-xl border border-green-500/20">
+ //                       <Info className="w-6 h-6 text-blue-400" />
+ //                       <span className="text-green-200 font-medium">Scroll down for detailed treatment plan</span>
+ //                     </div>
+ //                   </div>
+ //                 </div>
+ //               )}
+ //             </div>
+ //             {/* Quick Tips */}
+ //             <div className="bg-gradient-to-br from-blue-600/20 to-cyan-600/20 rounded-3xl shadow-2xl p-8 border border-blue-500/30">
+ //               <h4 className="text-2xl font-bold text-white mb-4 flex items-center gap-3">
+ //                 <Camera className="w-7 h-7 text-blue-300" />
+ //                 Tips for Best Results
+ //               </h4>
+ //               <ul className="space-y-3">
+ //                 {[
+ //                   "Take photos in good natural lighting",
+ //                   "Focus on the affected area of the plant",
+ //                   "Include the entire leaf if possible",
+ //                   "Capture multiple angles for accuracy",
+ //                   "Avoid shadows and blurry images"
+ //                 ].map((tip, idx) => (
+ //                   <li key={idx} className="flex items-start gap-3 text-blue-100">
+ //                     <CheckCircle className="w-5 h-5 mt-0.5 flex-shrink-0 text-blue-300" />
+ //                     <span>{tip}</span>
+ //                   </li>
+ //                 ))}
+ //               </ul>
+ //             </div>
+ //           </div>
+ //           {/* Disease Information Section */}
+ //           <div className="space-y-6">
+ //             <div className="bg-white/5 backdrop-blur-sm rounded-3xl shadow-2xl p-8 border border-green-500/20">
+ //               <h3 className="text-2xl font-semibold text-white mb-6 flex items-center gap-3">
+ //                 <Bug className="w-7 h-7 text-red-400" />
+ //                 Common Crop Diseases
+ //               </h3>
+ //               <div className="space-y-4 max-h-[800px] overflow-y-auto pr-2 custom-scrollbar">
+ //                 {diseaseInfo.map((disease, idx) => (
+ //                   <div
+ //                     key={idx}
+ //                     className="border-2 border-green-500/20 rounded-2xl overflow-hidden hover:border-green-500/40 transition-all duration-300 hover:shadow-lg bg-green-950/30 cursor-pointer"
+ //                     onClick={() => setSelectedDisease(selectedDisease === idx ? null : idx)}
+ //                   >
+ //                     <div className="p-6 hover:bg-green-500/5 transition-all duration-300">
+ //                       <div className="flex items-center justify-between mb-3">
+ //                         <div className="flex items-center gap-4">
+ //                           <div className={`p-3 bg-gradient-to-br ${getColorClasses(disease.color)} rounded-xl shadow-lg transform hover:scale-110 transition-transform duration-300`}>
+ //                             <disease.icon className="w-7 h-7 text-white" />
+ //                           </div>
+ //                           <div>
+ //                             <h4 className="text-xl font-bold text-white">{disease.name}</h4>
+ //                             <span className={`inline-block px-3 py-1 rounded-full text-sm font-semibold mt-1 border ${getSeverityColor(disease.severity)}`}>
+ //                               {disease.severity} Severity
+ //                             </span>
+ //                           </div>
+ //                         </div>
+ //                         <Info className={`w-6 h-6 text-green-400 transition-transform duration-300 ${selectedDisease === idx ? 'rotate-180' : ''}`} />
+ //                       </div>
+ //                       <p className="text-green-200 leading-relaxed">{disease.description}</p>
+ //                     </div>
+ //                     {/* Expanded Details */}
+ //                     <div className={`transition-all duration-500 overflow-hidden ${selectedDisease === idx ? 'max-h-[1000px] opacity-100' : 'max-h-0 opacity-0'}`}>
+ //                       <div className="p-6 bg-green-950/50 border-t-2 border-green-500/10 space-y-6">
+ //                         {/* Symptoms */}
+ //                         <div>
+ //                           <h5 className="font-bold text-lg text-white mb-3 flex items-center gap-2">
+ //                             <AlertTriangle className="w-5 h-5 text-orange-400" />
+ //                             Symptoms
+ //                           </h5>
+ //                           <ul className="grid grid-cols-1 gap-2">
+ //                             {disease.symptoms.map((symptom, i) => (
+ //                               <li key={i} className="flex items-start gap-2 text-green-200">
+ //                                 <span className="text-orange-400 mt-1">•</span>
+ //                                 <span>{symptom}</span>
+ //                               </li>
+ //                             ))}
+ //                           </ul>
+ //                         </div>
+ //                         {/* Causes */}
+ //                         <div>
+ //                           <h5 className="font-bold text-lg text-white mb-3 flex items-center gap-2">
+ //                             <TrendingUp className="w-5 h-5 text-red-400" />
+ //                             Causes
+ //                           </h5>
+ //                           <ul className="grid grid-cols-1 gap-2">
+ //                             {disease.causes.map((cause, i) => (
+ //                               <li key={i} className="flex items-start gap-2 text-green-200">
+ //                                 <span className="text-red-400 mt-1">•</span>
+ //                                 <span>{cause}</span>
+ //                               </li>
+ //                             ))}
+ //                           </ul>
+ //                         </div>
+ //                         {/* Treatment */}
+ //                         <div>
+ //                           <h5 className="font-bold text-lg text-white mb-3 flex items-center gap-2">
+ //                             <Shield className="w-5 h-5 text-blue-400" />
+ //                             Treatment
+ //                           </h5>
+ //                           <ul className="grid grid-cols-1 gap-2">
+ //                             {disease.treatment.map((treat, i) => (
+ //                               <li key={i} className="flex items-start gap-2 text-green-200">
+ //                                 <CheckCircle className="w-5 h-5 text-blue-400 flex-shrink-0 mt-0.5" />
+ //                                 <span>{treat}</span>
+ //                               </li>
+ //                             ))}
+ //                           </ul>
+ //                         </div>
+ //                         {/* Prevention */}
+ //                         <div>
+ //                           <h5 className="font-bold text-lg text-white mb-3 flex items-center gap-2">
+ //                             <Leaf className="w-5 h-5 text-green-400" />
+ //                             Prevention
+ //                           </h5>
+ //                           <ul className="grid grid-cols-1 gap-2">
+ //                             {disease.prevention.map((prev, i) => (
+ //                               <li key={i} className="flex items-start gap-2 text-green-200">
+ //                                 <CheckCircle className="w-5 h-5 text-green-400 flex-shrink-0 mt-0.5" />
+ //                                 <span>{prev}</span>
+ //                               </li>
+ //                             ))}
+ //                           </ul>
+ //                         </div>
+ //                       </div>
+ //                     </div>
+ //                   </div>
+ //                 ))}
+ //               </div>
+ //             </div>
+ //           </div>
+ //         </div>
+ //       </main>
+ //       <style jsx>{`
+ //         @keyframes fadeIn {
+ //           from {
+ //             opacity: 0;
+ //             transform: translateY(-20px);
+ //           }
+ //           to {
+ //             opacity: 1;
+ //             transform: translateY(0);
+ //           }
+ //         }
+ //         @keyframes slideIn {
+ //           from {
+ //             opacity: 0;
+ //             transform: translateX(-20px);
+ //           }
+ //           to {
+ //             opacity: 1;
+ //             transform: translateX(0);
+ //           }
+ //         }
+ //         @keyframes bounce-slow {
+ //           0%, 100% {
+ //             transform: translateY(0);
+ //           }
+ //           50% {
+ //             transform: translateY(-10px);
+ //           }
+ //         }
+ //         .animate-fadeIn {
+ //           animation: fadeIn 0.6s ease-out;
+ //         }
+ //         .animate-slideIn {
+ //           animation: slideIn 0.5s ease-out;
+ //         }
+ //         .animate-bounce-slow {
+ //           animation: bounce-slow 2s ease-in-out infinite;
+ //         }
+ //         .custom-scrollbar::-webkit-scrollbar {
+ //           width: 8px;
+ //         }
+ //         .custom-scrollbar::-webkit-scrollbar-track {
+ //           background: rgba(16, 185, 129, 0.1);
+ //           border-radius: 10px;
+ //         }
+ //         .custom-scrollbar::-webkit-scrollbar-thumb {
+ //           background: rgba(16, 185, 129, 0.3);
+ //           border-radius: 10px;
+ //         }
+ //         .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+ //           background: rgba(16, 185, 129, 0.5);
+ //         }
+ //       `}</style>
+ //     </div>
+ //   );
+ // }
+}),
+"[project]/node_modules/next/dist/server/route-modules/app-page/module.compiled.js [app-ssr] (ecmascript)", ((__turbopack_context__, module, exports) => {
+"use strict";
+
+if ("TURBOPACK compile-time falsy", 0) //TURBOPACK unreachable
+;
+else {
+    if ("TURBOPACK compile-time falsy", 0) //TURBOPACK unreachable
+    ;
+    else {
+        if ("TURBOPACK compile-time truthy", 1) {
+            if ("TURBOPACK compile-time truthy", 1) {
+                module.exports = __turbopack_context__.r("[externals]/next/dist/compiled/next-server/app-page-turbo.runtime.dev.js [external] (next/dist/compiled/next-server/app-page-turbo.runtime.dev.js, cjs)");
+            } else //TURBOPACK unreachable
+            ;
+        } else //TURBOPACK unreachable
+        ;
+    }
+} //# sourceMappingURL=module.compiled.js.map
+}),
+"[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)", ((__turbopack_context__, module, exports) => {
+"use strict";
+
+module.exports = __turbopack_context__.r("[project]/node_modules/next/dist/server/route-modules/app-page/module.compiled.js [app-ssr] (ecmascript)").vendored['react-ssr'].ReactJsxDevRuntime; //# sourceMappingURL=react-jsx-dev-runtime.js.map
+}),
+"[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)", ((__turbopack_context__, module, exports) => {
+"use strict";
+
+module.exports = __turbopack_context__.r("[project]/node_modules/next/dist/server/route-modules/app-page/module.compiled.js [app-ssr] (ecmascript)").vendored['react-ssr'].React; //# sourceMappingURL=react.js.map
+}),
+"[project]/node_modules/lucide-react/dist/esm/shared/src/utils.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+/**
+ * @license lucide-react v0.454.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */ __turbopack_context__.s([
+    "mergeClasses",
+    ()=>mergeClasses,
+    "toKebabCase",
+    ()=>toKebabCase
+]);
+const toKebabCase = (string)=>string.replace(/([a-z0-9])([A-Z])/g, "$1-$2").toLowerCase();
+const mergeClasses = (...classes)=>classes.filter((className, index, array)=>{
+        return Boolean(className) && className.trim() !== "" && array.indexOf(className) === index;
+    }).join(" ").trim();
+;
+ //# sourceMappingURL=utils.js.map
+}),
+"[project]/node_modules/lucide-react/dist/esm/defaultAttributes.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+/**
+ * @license lucide-react v0.454.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */ __turbopack_context__.s([
+    "default",
+    ()=>defaultAttributes
+]);
+var defaultAttributes = {
+    xmlns: "http://www.w3.org/2000/svg",
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: 2,
+    strokeLinecap: "round",
+    strokeLinejoin: "round"
+};
+;
+ //# sourceMappingURL=defaultAttributes.js.map
+}),
+"[project]/node_modules/lucide-react/dist/esm/Icon.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+/**
+ * @license lucide-react v0.454.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */ __turbopack_context__.s([
+    "default",
+    ()=>Icon
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$defaultAttributes$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/defaultAttributes.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$shared$2f$src$2f$utils$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/shared/src/utils.js [app-ssr] (ecmascript)");
+;
+;
+;
+const Icon = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["forwardRef"])(({ color = "currentColor", size = 24, strokeWidth = 2, absoluteStrokeWidth, className = "", children, iconNode, ...rest }, ref)=>{
+    return (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createElement"])("svg", {
+        ref,
+        ...__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$defaultAttributes$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"],
+        width: size,
+        height: size,
+        stroke: color,
+        strokeWidth: absoluteStrokeWidth ? Number(strokeWidth) * 24 / Number(size) : strokeWidth,
+        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$shared$2f$src$2f$utils$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["mergeClasses"])("lucide", className),
+        ...rest
+    }, [
+        ...iconNode.map(([tag, attrs])=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createElement"])(tag, attrs)),
+        ...Array.isArray(children) ? children : [
+            children
+        ]
+    ]);
+});
+;
+ //# sourceMappingURL=Icon.js.map
+}),
+"[project]/node_modules/lucide-react/dist/esm/createLucideIcon.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+/**
+ * @license lucide-react v0.454.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */ __turbopack_context__.s([
+    "default",
+    ()=>createLucideIcon
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$shared$2f$src$2f$utils$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/shared/src/utils.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$Icon$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/Icon.js [app-ssr] (ecmascript)");
+;
+;
+;
+const createLucideIcon = (iconName, iconNode)=>{
+    const Component = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["forwardRef"])(({ className, ...props }, ref)=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createElement"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$Icon$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+            ref,
+            iconNode,
+            className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$shared$2f$src$2f$utils$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["mergeClasses"])(`lucide-${(0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$shared$2f$src$2f$utils$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["toKebabCase"])(iconName)}`, className),
+            ...props
+        }));
+    Component.displayName = `${iconName}`;
+    return Component;
+};
+;
+ //# sourceMappingURL=createLucideIcon.js.map
+}),
+"[project]/node_modules/lucide-react/dist/esm/icons/upload.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+/**
+ * @license lucide-react v0.454.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */ __turbopack_context__.s([
+    "default",
+    ()=>Upload
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$createLucideIcon$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/createLucideIcon.js [app-ssr] (ecmascript)");
+;
+const Upload = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$createLucideIcon$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"])("Upload", [
+    [
+        "path",
+        {
+            d: "M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4",
+            key: "ih7n3h"
+        }
+    ],
+    [
+        "polyline",
+        {
+            points: "17 8 12 3 7 8",
+            key: "t8dd8p"
+        }
+    ],
+    [
+        "line",
+        {
+            x1: "12",
+            x2: "12",
+            y1: "3",
+            y2: "15",
+            key: "widbto"
+        }
+    ]
+]);
+;
+ //# sourceMappingURL=upload.js.map
+}),
+"[project]/node_modules/lucide-react/dist/esm/icons/upload.js [app-ssr] (ecmascript) <export default as Upload>", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "Upload",
+    ()=>__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$upload$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"]
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$upload$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/upload.js [app-ssr] (ecmascript)");
+}),
+"[project]/node_modules/lucide-react/dist/esm/icons/x.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+/**
+ * @license lucide-react v0.454.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */ __turbopack_context__.s([
+    "default",
+    ()=>X
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$createLucideIcon$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/createLucideIcon.js [app-ssr] (ecmascript)");
+;
+const X = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$createLucideIcon$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"])("X", [
+    [
+        "path",
+        {
+            d: "M18 6 6 18",
+            key: "1bl5f8"
+        }
+    ],
+    [
+        "path",
+        {
+            d: "m6 6 12 12",
+            key: "d8bk6v"
+        }
+    ]
+]);
+;
+ //# sourceMappingURL=x.js.map
+}),
+"[project]/node_modules/lucide-react/dist/esm/icons/x.js [app-ssr] (ecmascript) <export default as X>", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "X",
+    ()=>__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$x$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"]
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$x$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/x.js [app-ssr] (ecmascript)");
+}),
+];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__ab0712b0._.js.map

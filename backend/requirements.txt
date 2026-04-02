@@ -1,7 +1,8 @@
-numpy==1.24.4
-scikit-learn==1.2.2
+numpy
+scikit-learn
 fastapi
 uvicorn
 requests
 google-genai
 python-dotenv
+catboost

@@ -1,6 +1,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from routes import weather, recommendations, agent
+from routes import weather, recommendations,location,agent,mandi
+
 
 app = FastAPI(title="Agrsense API")
 
@@ -16,6 +17,8 @@ app.add_middleware(
 app.include_router(weather.router, prefix="/api/weather", tags=["Weather"])
 app.include_router(recommendations.router, prefix="/api/recommendations", tags=["Recommendations"])
 app.include_router(agent.router, prefix="/api/agent", tags=["Agent"])
+app.include_router(location.router, prefix="/location", tags=["Location"])
+app.include_router(mandi.router, prefix="/api/mandi", tags=["Mandi"])
 
 @app.get("/")
 def read_root():

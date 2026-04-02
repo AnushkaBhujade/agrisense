@@ -1,0 +1,18 @@
+{
+  "Tomato_Late_Blight": {
+    "name": "Tomato Late Blight",
+    "shortDescription": "A serious fungal-like disease caused by Phytophthora infestans that spreads rapidly in cool, humid conditions and can destroy crops within days."
+  },
+  "Leaf_Blight": {
+    "name": "Leaf Blight",
+    "shortDescription": "Leaf blight causes brown lesions on leaves, reducing photosynthesis and weakening plant health over time."
+  },
+  "Rust_Disease": {
+    "name": "Rust Disease",
+    "shortDescription": "Rust disease appears as orange or brown pustules on leaves and spreads easily through wind-borne spores."
+  },
+  "Healthy": {
+    "name": "Healthy Plant",
+    "shortDescription": "No visible disease detected. The plant appears healthy based on the analyzed image."
+  }
+}

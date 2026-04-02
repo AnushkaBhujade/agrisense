@@ -1,0 +1,53 @@
+{
+  "projectInfo": {
+    "title": "AgriSense - Smart Agriculture Intelligence System",
+    "department": "Computer Science and Engineering",
+    "college": "Priyadarshini College of Engineering",
+    "year": "2025-2026"
+  },
+  "guide": {
+    "name": "Dr. Rajesh Kumar",
+    "designation": "Associate Professor",
+    "department": "Computer Science and Engineering",
+    "email": "rajesh.kumar@pce.edu",
+    "image": "/avatars/guide.png"
+  },
+  "students": [
+    {
+      "name": "Atharva Malode",
+      "rollNo": "PCE2021001",
+      "department": "Computer Science and Engineering",
+      "college": "Priyadarshini College of Engineering",
+      "email": "atharvamalode21@gmail.com",
+      "role": "Full Stack Developer",
+      "image": "/avatars/student1.png"
+    },
+    {
+      "name": "Priya Sharma",
+      "rollNo": "PCE2021002",
+      "department": "Computer Science and Engineering",
+      "college": "Priyadarshini College of Engineering",
+      "email": "priya.sharma@pce.edu",
+      "role": "AI/ML Engineer",
+      "image": "/avatars/student2.png"
+    },
+    {
+      "name": "Rahul Deshmukh",
+      "rollNo": "PCE2021003",
+      "department": "Computer Science and Engineering",
+      "college": "Priyadarshini College of Engineering",
+      "email": "rahul.deshmukh@pce.edu",
+      "role": "IoT Specialist",
+      "image": "/avatars/student3.png"
+    },
+    {
+      "name": "Sneha Patil",
+      "rollNo": "PCE2021004",
+      "department": "Computer Science and Engineering",
+      "college": "Priyadarshini College of Engineering",
+      "email": "sneha.patil@pce.edu",
+      "role": "UI/UX Designer",
+      "image": "/avatars/student4.png"
+    }
+  ]
+}
