@@ -1,21 +1,13 @@
+# routes/recommendation.py
+
 from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel
-import joblib
+from services.recomendation.crop_service import predict_crop
+from services.recomendation.fertilizer_service import get_fertilizer_plan
+from services.recomendation.cost_service import estimate_cost
 
 router = APIRouter()
 
-# =========================
-# 🔹 Load Model (FIXED)
-# =========================
-data = joblib.load("model/bossting.pkl")
-
-crop_model = data["model"]
-label_encoder = data["label_encoder"]
-
-
-# =========================
-# 🔹 Request Schema
-# =========================
 class CropRequest(BaseModel):
     nitrogen: float
     phosphorus: float
@@ -25,115 +17,67 @@ class CropRequest(BaseModel):
     humidity: float
     rainfall: float
 
-
-# =========================
-# 🔹 Fertilizer Logic
-# =========================
-def get_fertilizer(n: float, p: float, k: float):
-    recommendations = []
-    reasons = []
-
-    if n < 50:
-        recommendations.append("Urea (46% Nitrogen)")
-        reasons.append("Nitrogen is low")
-
-    if p < 30:
-        recommendations.append("DAP (18:46:0)")
-        reasons.append("Phosphorus is low")
-
-    if k < 30:
-        recommendations.append("MOP (0:0:60)")
-        reasons.append("Potassium is low")
-
-    if not recommendations:
-        recommendations.append("Balanced NPK (10:10:10)")
-        reasons.append("Soil nutrients are balanced")
-
-    return recommendations, reasons
-
-
-# =========================
-# 🔹 Crop Prediction Logic (FIXED)
-# =========================
-def predict_crop(n, p, k, ph, temp, rainfall, humidity):
-
-    # ✅ Correct feature order (same as training)
-    features = [[n, p, k, temp, humidity, ph, rainfall]]
-
-    probs = crop_model.predict_proba(features)[0]
-    top_idx = probs.argsort()[-3:][::-1]
-
-    top_crops = [
-        {
-            "crop": label_encoder.inverse_transform([i])[0],
-            "confidence": float(probs[i])
-        }
-        for i in top_idx
-    ]
-
-    return top_crops
-
-
-# =========================
-# 🔹 API Endpoint
-# =========================
 @router.post("/")
 def recommend(data: CropRequest):
-
-    # 🔒 Validation
+    # 1. Basic Validation
     if not (0 <= data.ph <= 14):
         raise HTTPException(status_code=400, detail="Invalid pH value")
 
     try:
-        # Extract inputs
-        n = data.nitrogen
-        p = data.phosphorus
-        k = data.potassium
-        ph_val = data.ph
-        temp = data.temperature
-        humidity = data.humidity
-        rainfall = data.rainfall
+        # 2. Crop Prediction Logic
+        # Uses Climate + Soil data to predict the best crop
+        crops = predict_crop(
+            data.nitrogen,
+            data.phosphorus,
+            data.potassium,
+            data.temperature,
+            data.humidity,
+            data.ph,
+            data.rainfall
+        )
 
-        # 🔹 Crop Prediction
-        top_crops = predict_crop(n, p, k, ph_val, temp, rainfall, humidity)
-        main_crop = top_crops[0]["crop"]
+        if not crops:
+            raise HTTPException(status_code=404, detail="No suitable crop found for these conditions")
 
-        # 🔹 Fertilizer Recommendation
-        fertilizers, reasons = get_fertilizer(n, p, k)
+        main_crop = crops[0]["crop"]
 
+        # 3. Fertilizer Planning
+        # We pass the manual NPK and pH to calculate the nutrient gap
+        soil_data = {
+            "nitrogen": data.nitrogen,
+            "phosphorus": data.phosphorus,
+            "potassium": data.potassium,
+            "ph": data.ph 
+        }
+
+        fertilizer_plan = get_fertilizer_plan(main_crop, soil_data)
+
+        # 4. Cost Estimation
+        # Combines the fertilizer quantities with seeds/planting costs
+        cost = estimate_cost(main_crop, fertilizer_plan)
+
+        # 5. Final Structured Response
         return {
             "status": "success",
-
-            "input_summary": {
-                "N": n,
-                "P": p,
-                "K": k,
-                "pH": ph_val,
-                "temperature": temp,
-                "humidity": humidity,
-                "rainfall": rainfall
-            },
-
             "crop_recommendation": {
                 "recommended_crop": main_crop,
-                "top_3": top_crops
+                "top_3_suggestions": crops
             },
-
-            "fertilizer_recommendation": {
-                "fertilizers": fertilizers,
-                "reasons": reasons
+            "fertilizer_analysis": {
+                "nutrient_deficit_ha": fertilizer_plan["required_npk_per_ha"],
+                "recommended_fertilizers": fertilizer_plan["fertilizers"],
+                "application_schedule": fertilizer_plan["application_schedule"]
             },
-
-            "cost_optimization": {
-                "message": "This recommendation is a general estimate based on input values. For precise cost planning and optimized yield strategies, consult an agricultural expert or use an advanced agentic AI system tailored to your specific farm conditions.",
-                
-                "tips": [
-                    "Apply fertilizers in split doses",
-                    "Use drip irrigation to reduce waste",
-                    "Avoid overuse of nitrogen fertilizers"
-                ]
-            }
+            "economic_estimation": {
+                "fertilizer_cost": cost["fertilizer_cost"],
+                "planting_cost": cost["planting_cost"],
+                "total_estimated_cost_ha": cost["total_cost"],
+                "currency": "INR",
+                "area_unit": "1 Hectare"
+            },
+            "disclaimer": "This is a decision support estimate based on official government guidelines. Actual field results may vary."
         }
 
     except Exception as e:
-        raise HTTPException(status_code=500, detail=str(e))
+        # Detailed error handling for debugging
+        raise HTTPException(status_code=500, detail=f"Recommendation Engine Error: {str(e)}")
