@@ -29,7 +29,7 @@ function LoginPage() {
         setError("");
         setLoading(true);
         setTimeout(()=>{
-            if (email === "atharvamalode21@gmail.com" && password === "1234") {
+            if (email === "anushkabhujade9@gmail.com" && password === "1234") {
                 // Store auth state (you can use cookies/localStorage in production)
                 sessionStorage.setItem("isAuthenticated", "true");
                 router.push("/home");
@@ -40,13 +40,13 @@ function LoginPage() {
         }, 1200);
     };
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "jsx-1dac47cd778b0095" + " " + "min-h-screen bg-gradient-to-br from-green-950 via-green-900 to-green-950 flex items-center justify-center p-4 overflow-hidden",
+        className: "jsx-24f70e870f96f006" + " " + "min-h-screen bg-gradient-to-br from-green-950 via-green-900 to-green-950 flex items-center justify-center p-4 overflow-hidden",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "jsx-1dac47cd778b0095" + " " + "absolute inset-0 overflow-hidden",
+                className: "jsx-24f70e870f96f006" + " " + "absolute inset-0 overflow-hidden",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "jsx-1dac47cd778b0095" + " " + "absolute top-20 left-10 w-72 h-72 bg-green-500/10 rounded-full blur-3xl animate-pulse"
+                        className: "jsx-24f70e870f96f006" + " " + "absolute top-20 left-10 w-72 h-72 bg-green-500/10 rounded-full blur-3xl animate-pulse"
                     }, void 0, false, {
                         fileName: "[project]/app/login/page.tsx",
                         lineNumber: 36,
@@ -56,7 +56,7 @@ function LoginPage() {
                         style: {
                             animationDelay: "1s"
                         },
-                        className: "jsx-1dac47cd778b0095" + " " + "absolute bottom-20 right-10 w-96 h-96 bg-emerald-500/10 rounded-full blur-3xl animate-pulse"
+                        className: "jsx-24f70e870f96f006" + " " + "absolute bottom-20 right-10 w-96 h-96 bg-emerald-500/10 rounded-full blur-3xl animate-pulse"
                     }, void 0, false, {
                         fileName: "[project]/app/login/page.tsx",
                         lineNumber: 37,
@@ -66,7 +66,7 @@ function LoginPage() {
                         style: {
                             animationDelay: "2s"
                         },
-                        className: "jsx-1dac47cd778b0095" + " " + "absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-green-400/5 rounded-full blur-3xl animate-pulse"
+                        className: "jsx-24f70e870f96f006" + " " + "absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-green-400/5 rounded-full blur-3xl animate-pulse"
                     }, void 0, false, {
                         fileName: "[project]/app/login/page.tsx",
                         lineNumber: 38,
@@ -79,17 +79,17 @@ function LoginPage() {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "jsx-1dac47cd778b0095" + " " + "relative w-full max-w-md z-10",
+                className: "jsx-24f70e870f96f006" + " " + "relative w-full max-w-md z-10",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "jsx-1dac47cd778b0095" + " " + "text-center mb-8 animate-fadeIn",
+                        className: "jsx-24f70e870f96f006" + " " + "text-center mb-8 animate-fadeIn",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "jsx-1dac47cd778b0095" + " " + "inline-block p-4 bg-green-500/20 rounded-full mb-4 animate-bounce backdrop-blur-sm border border-green-400/30",
+                                className: "jsx-24f70e870f96f006" + " " + "inline-block p-4 bg-green-500/20 rounded-full mb-4 animate-bounce backdrop-blur-sm border border-green-400/30",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                     viewBox: "0 0 100 100",
                                     fill: "none",
-                                    className: "jsx-1dac47cd778b0095" + " " + "w-16 h-16 text-green-400",
+                                    className: "jsx-24f70e870f96f006" + " " + "w-16 h-16 text-green-400",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                             d: "M50 85 Q50 65 35 50 Q20 35 25 20",
@@ -97,7 +97,7 @@ function LoginPage() {
                                             strokeWidth: "4",
                                             strokeLinecap: "round",
                                             strokeLinejoin: "round",
-                                            className: "jsx-1dac47cd778b0095"
+                                            className: "jsx-24f70e870f96f006"
                                         }, void 0, false, {
                                             fileName: "[project]/app/login/page.tsx",
                                             lineNumber: 46,
@@ -109,7 +109,7 @@ function LoginPage() {
                                             strokeWidth: "4",
                                             strokeLinecap: "round",
                                             strokeLinejoin: "round",
-                                            className: "jsx-1dac47cd778b0095"
+                                            className: "jsx-24f70e870f96f006"
                                         }, void 0, false, {
                                             fileName: "[project]/app/login/page.tsx",
                                             lineNumber: 47,
@@ -120,7 +120,7 @@ function LoginPage() {
                                             cy: "87",
                                             r: "10",
                                             fill: "currentColor",
-                                            className: "jsx-1dac47cd778b0095"
+                                            className: "jsx-24f70e870f96f006"
                                         }, void 0, false, {
                                             fileName: "[project]/app/login/page.tsx",
                                             lineNumber: 48,
@@ -131,7 +131,7 @@ function LoginPage() {
                                             cy: "45",
                                             r: "3",
                                             fill: "currentColor",
-                                            className: "jsx-1dac47cd778b0095" + " " + "animate-pulse"
+                                            className: "jsx-24f70e870f96f006" + " " + "animate-pulse"
                                         }, void 0, false, {
                                             fileName: "[project]/app/login/page.tsx",
                                             lineNumber: 49,
@@ -145,7 +145,7 @@ function LoginPage() {
                                             style: {
                                                 animationDelay: "0.3s"
                                             },
-                                            className: "jsx-1dac47cd778b0095" + " " + "animate-pulse"
+                                            className: "jsx-24f70e870f96f006" + " " + "animate-pulse"
                                         }, void 0, false, {
                                             fileName: "[project]/app/login/page.tsx",
                                             lineNumber: 50,
@@ -163,7 +163,7 @@ function LoginPage() {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
-                                className: "jsx-1dac47cd778b0095" + " " + "text-5xl font-bold text-white mb-2 tracking-tight",
+                                className: "jsx-24f70e870f96f006" + " " + "text-5xl font-bold text-white mb-2 tracking-tight",
                                 children: "AgriSense"
                             }, void 0, false, {
                                 fileName: "[project]/app/login/page.tsx",
@@ -171,7 +171,7 @@ function LoginPage() {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                className: "jsx-1dac47cd778b0095" + " " + "text-green-300 text-lg",
+                                className: "jsx-24f70e870f96f006" + " " + "text-green-300 text-lg",
                                 children: "Smart Agriculture Intelligence"
                             }, void 0, false, {
                                 fileName: "[project]/app/login/page.tsx",
@@ -179,17 +179,17 @@ function LoginPage() {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "jsx-1dac47cd778b0095" + " " + "mt-4 flex items-center justify-center gap-2 text-green-400/60 text-sm",
+                                className: "jsx-24f70e870f96f006" + " " + "mt-4 flex items-center justify-center gap-2 text-green-400/60 text-sm",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "jsx-1dac47cd778b0095" + " " + "w-2 h-2 bg-green-400 rounded-full animate-pulse"
+                                        className: "jsx-24f70e870f96f006" + " " + "w-2 h-2 bg-green-400 rounded-full animate-pulse"
                                     }, void 0, false, {
                                         fileName: "[project]/app/login/page.tsx",
                                         lineNumber: 56,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: "jsx-1dac47cd778b0095",
+                                        className: "jsx-24f70e870f96f006",
                                         children: "AI-Powered Farming Solutions"
                                     }, void 0, false, {
                                         fileName: "[project]/app/login/page.tsx",
@@ -209,13 +209,13 @@ function LoginPage() {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "jsx-1dac47cd778b0095" + " " + "bg-white/10 backdrop-blur-lg rounded-3xl p-8 shadow-2xl border border-white/20 hover:border-green-400/30 transition-all duration-500 animate-slideUp",
+                        className: "jsx-24f70e870f96f006" + " " + "bg-white/10 backdrop-blur-lg rounded-3xl p-8 shadow-2xl border border-white/20 hover:border-green-400/30 transition-all duration-500 animate-slideUp",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "jsx-1dac47cd778b0095" + " " + "mb-6",
+                                className: "jsx-24f70e870f96f006" + " " + "mb-6",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                        className: "jsx-1dac47cd778b0095" + " " + "text-2xl font-bold text-white mb-2",
+                                        className: "jsx-24f70e870f96f006" + " " + "text-2xl font-bold text-white mb-2",
                                         children: "Welcome Back"
                                     }, void 0, false, {
                                         fileName: "[project]/app/login/page.tsx",
@@ -223,7 +223,7 @@ function LoginPage() {
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: "jsx-1dac47cd778b0095" + " " + "text-green-300/80 text-sm",
+                                        className: "jsx-24f70e870f96f006" + " " + "text-green-300/80 text-sm",
                                         children: "Sign in to access your dashboard"
                                     }, void 0, false, {
                                         fileName: "[project]/app/login/page.tsx",
@@ -238,13 +238,13 @@ function LoginPage() {
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
                                 onSubmit: handleSubmit,
-                                className: "jsx-1dac47cd778b0095" + " " + "space-y-5",
+                                className: "jsx-24f70e870f96f006" + " " + "space-y-5",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "jsx-1dac47cd778b0095" + " " + "space-y-2",
+                                        className: "jsx-24f70e870f96f006" + " " + "space-y-2",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                                className: "jsx-1dac47cd778b0095" + " " + "block text-green-200 text-sm font-medium",
+                                                className: "jsx-24f70e870f96f006" + " " + "block text-green-200 text-sm font-medium",
                                                 children: "Email Address"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/login/page.tsx",
@@ -252,21 +252,21 @@ function LoginPage() {
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "jsx-1dac47cd778b0095" + " " + "relative",
+                                                className: "jsx-24f70e870f96f006" + " " + "relative",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "jsx-1dac47cd778b0095" + " " + "absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none",
+                                                        className: "jsx-24f70e870f96f006" + " " + "absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none",
                                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                                             fill: "none",
                                                             stroke: "currentColor",
                                                             viewBox: "0 0 24 24",
-                                                            className: "jsx-1dac47cd778b0095" + " " + "w-5 h-5 text-green-400/50",
+                                                            className: "jsx-24f70e870f96f006" + " " + "w-5 h-5 text-green-400/50",
                                                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                                 strokeLinecap: "round",
                                                                 strokeLinejoin: "round",
                                                                 strokeWidth: "2",
                                                                 d: "M16 12a4 4 0 10-8 0 4 4 0 008 0zm0 0v1.5a2.5 2.5 0 005 0V12a9 9 0 10-9 9m4.5-1.206a8.959 8.959 0 01-4.5 1.207",
-                                                                className: "jsx-1dac47cd778b0095"
+                                                                className: "jsx-24f70e870f96f006"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/login/page.tsx",
                                                                 lineNumber: 77,
@@ -288,7 +288,7 @@ function LoginPage() {
                                                         onChange: (e)=>setEmail(e.target.value),
                                                         placeholder: "Enter your email",
                                                         required: true,
-                                                        className: "jsx-1dac47cd778b0095" + " " + "w-full bg-white/10 border border-green-500/30 rounded-xl pl-12 pr-4 py-3 text-white placeholder-green-300/50 focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all"
+                                                        className: "jsx-24f70e870f96f006" + " " + "w-full bg-white/10 border border-green-500/30 rounded-xl pl-12 pr-4 py-3 text-white placeholder-green-300/50 focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/login/page.tsx",
                                                         lineNumber: 80,
@@ -307,10 +307,10 @@ function LoginPage() {
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "jsx-1dac47cd778b0095" + " " + "space-y-2",
+                                        className: "jsx-24f70e870f96f006" + " " + "space-y-2",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                                className: "jsx-1dac47cd778b0095" + " " + "block text-green-200 text-sm font-medium",
+                                                className: "jsx-24f70e870f96f006" + " " + "block text-green-200 text-sm font-medium",
                                                 children: "Password"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/login/page.tsx",
@@ -318,21 +318,21 @@ function LoginPage() {
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "jsx-1dac47cd778b0095" + " " + "relative",
+                                                className: "jsx-24f70e870f96f006" + " " + "relative",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "jsx-1dac47cd778b0095" + " " + "absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none",
+                                                        className: "jsx-24f70e870f96f006" + " " + "absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none",
                                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                                             fill: "none",
                                                             stroke: "currentColor",
                                                             viewBox: "0 0 24 24",
-                                                            className: "jsx-1dac47cd778b0095" + " " + "w-5 h-5 text-green-400/50",
+                                                            className: "jsx-24f70e870f96f006" + " " + "w-5 h-5 text-green-400/50",
                                                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                                 strokeLinecap: "round",
                                                                 strokeLinejoin: "round",
                                                                 strokeWidth: "2",
                                                                 d: "M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z",
-                                                                className: "jsx-1dac47cd778b0095"
+                                                                className: "jsx-24f70e870f96f006"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/login/page.tsx",
                                                                 lineNumber: 99,
@@ -354,7 +354,7 @@ function LoginPage() {
                                                         onChange: (e)=>setPassword(e.target.value),
                                                         placeholder: "Enter your password",
                                                         required: true,
-                                                        className: "jsx-1dac47cd778b0095" + " " + "w-full bg-white/10 border border-green-500/30 rounded-xl pl-12 pr-4 py-3 text-white placeholder-green-300/50 focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all"
+                                                        className: "jsx-24f70e870f96f006" + " " + "w-full bg-white/10 border border-green-500/30 rounded-xl pl-12 pr-4 py-3 text-white placeholder-green-300/50 focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/login/page.tsx",
                                                         lineNumber: 102,
@@ -373,17 +373,17 @@ function LoginPage() {
                                         columnNumber: 13
                                     }, this),
                                     error && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "jsx-1dac47cd778b0095" + " " + "bg-red-500/20 border border-red-500/50 rounded-xl p-3 text-red-200 text-sm flex items-center gap-2 animate-shake",
+                                        className: "jsx-24f70e870f96f006" + " " + "bg-red-500/20 border border-red-500/50 rounded-xl p-3 text-red-200 text-sm flex items-center gap-2 animate-shake",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                                 fill: "currentColor",
                                                 viewBox: "0 0 20 20",
-                                                className: "jsx-1dac47cd778b0095" + " " + "w-5 h-5",
+                                                className: "jsx-24f70e870f96f006" + " " + "w-5 h-5",
                                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                     fillRule: "evenodd",
                                                     d: "M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z",
                                                     clipRule: "evenodd",
-                                                    className: "jsx-1dac47cd778b0095"
+                                                    className: "jsx-24f70e870f96f006"
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/login/page.tsx",
                                                     lineNumber: 117,
@@ -404,13 +404,13 @@ function LoginPage() {
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                         type: "submit",
                                         disabled: loading,
-                                        className: "jsx-1dac47cd778b0095" + " " + "w-full bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-500 hover:to-emerald-500 text-white font-semibold py-3.5 rounded-xl transition-all shadow-lg hover:shadow-green-500/30 disabled:opacity-50 disabled:cursor-not-allowed transform hover:scale-[1.02] active:scale-[0.98] duration-200",
+                                        className: "jsx-24f70e870f96f006" + " " + "w-full bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-500 hover:to-emerald-500 text-white font-semibold py-3.5 rounded-xl transition-all shadow-lg hover:shadow-green-500/30 disabled:opacity-50 disabled:cursor-not-allowed transform hover:scale-[1.02] active:scale-[0.98] duration-200",
                                         children: loading ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                            className: "jsx-1dac47cd778b0095" + " " + "flex items-center justify-center gap-3",
+                                            className: "jsx-24f70e870f96f006" + " " + "flex items-center justify-center gap-3",
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                                     viewBox: "0 0 24 24",
-                                                    className: "jsx-1dac47cd778b0095" + " " + "animate-spin h-5 w-5",
+                                                    className: "jsx-24f70e870f96f006" + " " + "animate-spin h-5 w-5",
                                                     children: [
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
                                                             cx: "12",
@@ -419,7 +419,7 @@ function LoginPage() {
                                                             stroke: "currentColor",
                                                             strokeWidth: "4",
                                                             fill: "none",
-                                                            className: "jsx-1dac47cd778b0095" + " " + "opacity-25"
+                                                            className: "jsx-24f70e870f96f006" + " " + "opacity-25"
                                                         }, void 0, false, {
                                                             fileName: "[project]/app/login/page.tsx",
                                                             lineNumber: 132,
@@ -428,7 +428,7 @@ function LoginPage() {
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                             fill: "currentColor",
                                                             d: "M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z",
-                                                            className: "jsx-1dac47cd778b0095" + " " + "opacity-75"
+                                                            className: "jsx-24f70e870f96f006" + " " + "opacity-75"
                                                         }, void 0, false, {
                                                             fileName: "[project]/app/login/page.tsx",
                                                             lineNumber: 133,
@@ -441,7 +441,7 @@ function LoginPage() {
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                    className: "jsx-1dac47cd778b0095",
+                                                    className: "jsx-24f70e870f96f006",
                                                     children: "Signing in..."
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/login/page.tsx",
@@ -454,10 +454,10 @@ function LoginPage() {
                                             lineNumber: 130,
                                             columnNumber: 17
                                         }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                            className: "jsx-1dac47cd778b0095" + " " + "flex items-center justify-center gap-2",
+                                            className: "jsx-24f70e870f96f006" + " " + "flex items-center justify-center gap-2",
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                    className: "jsx-1dac47cd778b0095",
+                                                    className: "jsx-24f70e870f96f006",
                                                     children: "Sign In"
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/login/page.tsx",
@@ -468,13 +468,13 @@ function LoginPage() {
                                                     fill: "none",
                                                     stroke: "currentColor",
                                                     viewBox: "0 0 24 24",
-                                                    className: "jsx-1dac47cd778b0095" + " " + "w-5 h-5",
+                                                    className: "jsx-24f70e870f96f006" + " " + "w-5 h-5",
                                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                         strokeLinecap: "round",
                                                         strokeLinejoin: "round",
                                                         strokeWidth: "2",
                                                         d: "M13 7l5 5m0 0l-5 5m5-5H6",
-                                                        className: "jsx-1dac47cd778b0095"
+                                                        className: "jsx-24f70e870f96f006"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/login/page.tsx",
                                                         lineNumber: 141,
@@ -503,20 +503,20 @@ function LoginPage() {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "jsx-1dac47cd778b0095" + " " + "mt-6 p-4 bg-green-500/10 border border-green-500/20 rounded-xl",
+                                className: "jsx-24f70e870f96f006" + " " + "mt-6 p-4 bg-green-500/10 border border-green-500/20 rounded-xl",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: "jsx-1dac47cd778b0095" + " " + "text-green-300 text-sm font-medium mb-2 flex items-center gap-2",
+                                        className: "jsx-24f70e870f96f006" + " " + "text-green-300 text-sm font-medium mb-2 flex items-center gap-2",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                                 fill: "currentColor",
                                                 viewBox: "0 0 20 20",
-                                                className: "jsx-1dac47cd778b0095" + " " + "w-4 h-4",
+                                                className: "jsx-24f70e870f96f006" + " " + "w-4 h-4",
                                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                     fillRule: "evenodd",
                                                     d: "M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z",
                                                     clipRule: "evenodd",
-                                                    className: "jsx-1dac47cd778b0095"
+                                                    className: "jsx-24f70e870f96f006"
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/login/page.tsx",
                                                     lineNumber: 152,
@@ -535,18 +535,18 @@ function LoginPage() {
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "jsx-1dac47cd778b0095" + " " + "text-green-200/70 text-xs space-y-1 font-mono",
+                                        className: "jsx-24f70e870f96f006" + " " + "text-green-200/70 text-xs space-y-1 font-mono",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                className: "jsx-1dac47cd778b0095",
-                                                children: "Email: atharvamalode21@gmail.com"
+                                                className: "jsx-24f70e870f96f006",
+                                                children: "Email: anushkabhujade9@gmail.com"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/login/page.tsx",
                                                 lineNumber: 157,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                className: "jsx-1dac47cd778b0095",
+                                                className: "jsx-24f70e870f96f006",
                                                 children: "Password: 1234"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/login/page.tsx",
@@ -572,20 +572,20 @@ function LoginPage() {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "jsx-1dac47cd778b0095" + " " + "mt-8 text-center space-y-2",
+                        className: "jsx-24f70e870f96f006" + " " + "mt-8 text-center space-y-2",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                className: "jsx-1dac47cd778b0095" + " " + "text-green-300/60 text-sm flex items-center justify-center gap-2",
+                                className: "jsx-24f70e870f96f006" + " " + "text-green-300/60 text-sm flex items-center justify-center gap-2",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                         fill: "currentColor",
                                         viewBox: "0 0 20 20",
-                                        className: "jsx-1dac47cd778b0095" + " " + "w-4 h-4",
+                                        className: "jsx-24f70e870f96f006" + " " + "w-4 h-4",
                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                             fillRule: "evenodd",
                                             d: "M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z",
                                             clipRule: "evenodd",
-                                            className: "jsx-1dac47cd778b0095"
+                                            className: "jsx-24f70e870f96f006"
                                         }, void 0, false, {
                                             fileName: "[project]/app/login/page.tsx",
                                             lineNumber: 167,
@@ -604,7 +604,7 @@ function LoginPage() {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                className: "jsx-1dac47cd778b0095" + " " + "text-green-400/40 text-xs",
+                                className: "jsx-24f70e870f96f006" + " " + "text-green-400/40 text-xs",
                                 children: "© 2026 AgriSense. Empowering farmers with AI."
                             }, void 0, false, {
                                 fileName: "[project]/app/login/page.tsx",
@@ -624,8 +624,8 @@ function LoginPage() {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$styled$2d$jsx$2f$style$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                id: "1dac47cd778b0095",
-                children: "@keyframes fadeIn{0%{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)}}@keyframes slideUp{0%{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}@keyframes shake{0%,to{transform:translate(0)}25%{transform:translate(-5px)}75%{transform:translate(5px)}}.animate-fadeIn.jsx-1dac47cd778b0095{animation:.6s ease-out fadeIn}.animate-slideUp.jsx-1dac47cd778b0095{animation:.6s ease-out slideUp}.animate-shake.jsx-1dac47cd778b0095{animation:.4s ease-in-out shake}"
+                id: "24f70e870f96f006",
+                children: "@keyframes fadeIn{0%{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)}}@keyframes slideUp{0%{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}@keyframes shake{0%,to{transform:translate(0)}25%{transform:translate(-5px)}75%{transform:translate(5px)}}.animate-fadeIn.jsx-24f70e870f96f006{animation:.6s ease-out fadeIn}.animate-slideUp.jsx-24f70e870f96f006{animation:.6s ease-out slideUp}.animate-shake.jsx-24f70e870f96f006{animation:.4s ease-in-out shake}"
             }, void 0, false, void 0, this)
         ]
     }, void 0, true, {

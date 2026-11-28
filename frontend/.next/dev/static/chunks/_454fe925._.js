@@ -614,7 +614,7 @@ function DataSourceSelector({ fetchFromSatellite, fetching, resetForm, inputMode
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                         className: "font-semibold text-white",
-                                        children: fetching ? "📡 Fetching..." : "Fetch from Satellite"
+                                        children: fetching ? "📡 Fetching..." : "Fetch Data"
                                     }, void 0, false, {
                                         fileName: "[project]/components/DataSourceSelector.tsx",
                                         lineNumber: 28,
@@ -3044,7 +3044,7 @@ function PredictionPage() {
         columnNumber: 5
     }, this);
 }
-_s(PredictionPage, "D9YiMBXpQii5zibx6Cf9IJP9AtI=", false, function() {
+_s(PredictionPage, "aVL3is/iP/pDOYjuaHz+Sy4pTEM=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$hooks$2f$useRecommendation$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRecommendation"],
         __TURBOPACK__imported__module__$5b$project$5d2f$hooks$2f$useAgentReport$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useAgentReport"]

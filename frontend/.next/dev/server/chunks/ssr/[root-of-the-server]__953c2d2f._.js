@@ -192,7 +192,7 @@ function Navbar() {
 }),
 "[project]/app/info/team.json (json)", ((__turbopack_context__) => {
 
-__turbopack_context__.v({"projectInfo":{"title":"AgriSense - Smart Agriculture Intelligence System","department":"Computer Science and Engineering","college":"Priyadarshini College of Engineering","year":"2025-2026"},"guide":{"name":"Dr. Rajesh Kumar","designation":"Associate Professor","department":"Computer Science and Engineering","email":"rajesh.kumar@pce.edu","image":"/avatars/guide.png"},"students":[{"name":"Atharva Malode","rollNo":"PCE2021001","department":"Computer Science and Engineering","college":"Priyadarshini College of Engineering","email":"atharvamalode21@gmail.com","role":"Full Stack Developer","image":"/avatars/student1.png"},{"name":"Priya Sharma","rollNo":"PCE2021002","department":"Computer Science and Engineering","college":"Priyadarshini College of Engineering","email":"priya.sharma@pce.edu","role":"AI/ML Engineer","image":"/avatars/student2.png"},{"name":"Rahul Deshmukh","rollNo":"PCE2021003","department":"Computer Science and Engineering","college":"Priyadarshini College of Engineering","email":"rahul.deshmukh@pce.edu","role":"IoT Specialist","image":"/avatars/student3.png"},{"name":"Sneha Patil","rollNo":"PCE2021004","department":"Computer Science and Engineering","college":"Priyadarshini College of Engineering","email":"sneha.patil@pce.edu","role":"UI/UX Designer","image":"/avatars/student4.png"}]});}),
+__turbopack_context__.v({"projectInfo":{"title":"AgriSense - Smart Agriculture Intelligence System","department":"Information Technology","college":"Yeshwantrao Chavan College of Engineering","year":"2025-2026"},"guide":{"name":"Ms. Pooja Dhawane","designation":"Assistant Professor","department":"Information Technology","email":"pooja.dhawane@ycce.in","image":"/avatars/guide.png"},"students":[{"name":"Anushka Bhujade","rollNo":"23070938","department":"Information Technology","college":"Yeshwantrao Chavan College of Engineering","email":"23070938@ycce.in","role":"Team Leader","image":"/avatars/student1.png"},{"name":"Jayesh Kapgate","rollNo":"23070","department":"Information Technology","college":"Yeshwantrao Chavan College of Engineering","email":"23070@ycce.in","role":"Team Member","image":"/avatars/student2.png"},{"name":"Mohhamad Shaad Affandi","rollNo":"23070660","department":"Information Technology","college":"Yeshwantrao Chavan College of Engineering","email":"23070660@ycce.in","role":"Team Member","image":"/avatars/student3.png"},{"name":"Sanjeevni Kawade","rollNo":"23070","department":"Information Technology","college":"Yeshwantrao Chavan College of Engineering","email":"23070@ycce.in","role":"Team Member","image":"/avatars/student4.png"}]});}),
 "[project]/app/info/page.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
 "use strict";
 
@@ -291,13 +291,13 @@ function InfoPage() {
         return null;
     }
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "jsx-2a8ad50a92aa8bfc" + " " + "min-h-screen bg-gradient-to-br from-green-950 via-green-900 to-green-950",
+        className: "jsx-7cd611d9cea76674" + " " + "min-h-screen bg-gradient-to-br from-green-950 via-green-900 to-green-950",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "jsx-2a8ad50a92aa8bfc" + " " + "absolute inset-0 overflow-hidden pointer-events-none",
+                className: "jsx-7cd611d9cea76674" + " " + "absolute inset-0 overflow-hidden pointer-events-none",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "jsx-2a8ad50a92aa8bfc" + " " + "absolute top-20 left-10 w-72 h-72 bg-green-500/5 rounded-full blur-3xl animate-pulse"
+                        className: "jsx-7cd611d9cea76674" + " " + "absolute top-20 left-10 w-72 h-72 bg-green-500/5 rounded-full blur-3xl animate-pulse"
                     }, void 0, false, {
                         fileName: "[project]/app/info/page.tsx",
                         lineNumber: 47,
@@ -307,7 +307,7 @@ function InfoPage() {
                         style: {
                             animationDelay: "1s"
                         },
-                        className: "jsx-2a8ad50a92aa8bfc" + " " + "absolute bottom-20 right-10 w-96 h-96 bg-emerald-500/5 rounded-full blur-3xl animate-pulse"
+                        className: "jsx-7cd611d9cea76674" + " " + "absolute bottom-20 right-10 w-96 h-96 bg-emerald-500/5 rounded-full blur-3xl animate-pulse"
                     }, void 0, false, {
                         fileName: "[project]/app/info/page.tsx",
                         lineNumber: 48,
@@ -325,13 +325,13 @@ function InfoPage() {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
-                className: "jsx-2a8ad50a92aa8bfc" + " " + "relative max-w-7xl mx-auto px-4 py-8 space-y-8",
+                className: "jsx-7cd611d9cea76674" + " " + "relative max-w-7xl mx-auto px-4 py-8 space-y-8",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "jsx-2a8ad50a92aa8bfc" + " " + "text-center mb-12 animate-fadeIn",
+                        className: "jsx-7cd611d9cea76674" + " " + "text-center mb-12 animate-fadeIn",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "jsx-2a8ad50a92aa8bfc" + " " + "text-6xl mb-4",
+                                className: "jsx-7cd611d9cea76674" + " " + "text-6xl mb-4",
                                 children: "ℹ️"
                             }, void 0, false, {
                                 fileName: "[project]/app/info/page.tsx",
@@ -339,7 +339,7 @@ function InfoPage() {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                className: "jsx-2a8ad50a92aa8bfc" + " " + "text-4xl font-bold text-white mb-3",
+                                className: "jsx-7cd611d9cea76674" + " " + "text-4xl font-bold text-white mb-3",
                                 children: "Project Information"
                             }, void 0, false, {
                                 fileName: "[project]/app/info/page.tsx",
@@ -347,7 +347,7 @@ function InfoPage() {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                className: "jsx-2a8ad50a92aa8bfc" + " " + "text-green-300 text-lg",
+                                className: "jsx-7cd611d9cea76674" + " " + "text-green-300 text-lg",
                                 children: "Meet the team behind AgriSense"
                             }, void 0, false, {
                                 fileName: "[project]/app/info/page.tsx",
@@ -361,13 +361,13 @@ function InfoPage() {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "jsx-2a8ad50a92aa8bfc" + " " + "bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-green-500/20 animate-slideUp",
+                        className: "jsx-7cd611d9cea76674" + " " + "bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-green-500/20 animate-slideUp",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                className: "jsx-2a8ad50a92aa8bfc" + " " + "text-2xl font-bold text-white mb-6 flex items-center gap-3",
+                                className: "jsx-7cd611d9cea76674" + " " + "text-2xl font-bold text-white mb-6 flex items-center gap-3",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: "jsx-2a8ad50a92aa8bfc" + " " + "text-3xl",
+                                        className: "jsx-7cd611d9cea76674" + " " + "text-3xl",
                                         children: "🎯"
                                     }, void 0, false, {
                                         fileName: "[project]/app/info/page.tsx",
@@ -382,13 +382,13 @@ function InfoPage() {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "jsx-2a8ad50a92aa8bfc" + " " + "grid grid-cols-1 md:grid-cols-2 gap-6",
+                                className: "jsx-7cd611d9cea76674" + " " + "grid grid-cols-1 md:grid-cols-2 gap-6",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "jsx-2a8ad50a92aa8bfc" + " " + "bg-green-950/50 rounded-xl p-5 border border-green-500/10",
+                                        className: "jsx-7cd611d9cea76674" + " " + "bg-green-950/50 rounded-xl p-5 border border-green-500/10",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                className: "jsx-2a8ad50a92aa8bfc" + " " + "text-green-400 text-sm mb-2",
+                                                className: "jsx-7cd611d9cea76674" + " " + "text-green-400 text-sm mb-2",
                                                 children: "Project Title"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/info/page.tsx",
@@ -396,7 +396,7 @@ function InfoPage() {
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                className: "jsx-2a8ad50a92aa8bfc" + " " + "text-white font-semibold text-lg",
+                                                className: "jsx-7cd611d9cea76674" + " " + "text-white font-semibold text-lg",
                                                 children: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$info$2f$team$2e$json__$28$json$29$__["default"].projectInfo.title
                                             }, void 0, false, {
                                                 fileName: "[project]/app/info/page.tsx",
@@ -410,10 +410,10 @@ function InfoPage() {
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "jsx-2a8ad50a92aa8bfc" + " " + "bg-green-950/50 rounded-xl p-5 border border-green-500/10",
+                                        className: "jsx-7cd611d9cea76674" + " " + "bg-green-950/50 rounded-xl p-5 border border-green-500/10",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                className: "jsx-2a8ad50a92aa8bfc" + " " + "text-green-400 text-sm mb-2",
+                                                className: "jsx-7cd611d9cea76674" + " " + "text-green-400 text-sm mb-2",
                                                 children: "Department"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/info/page.tsx",
@@ -421,7 +421,7 @@ function InfoPage() {
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                className: "jsx-2a8ad50a92aa8bfc" + " " + "text-white font-semibold text-lg",
+                                                className: "jsx-7cd611d9cea76674" + " " + "text-white font-semibold text-lg",
                                                 children: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$info$2f$team$2e$json__$28$json$29$__["default"].projectInfo.department
                                             }, void 0, false, {
                                                 fileName: "[project]/app/info/page.tsx",
@@ -435,10 +435,10 @@ function InfoPage() {
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "jsx-2a8ad50a92aa8bfc" + " " + "bg-green-950/50 rounded-xl p-5 border border-green-500/10",
+                                        className: "jsx-7cd611d9cea76674" + " " + "bg-green-950/50 rounded-xl p-5 border border-green-500/10",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                className: "jsx-2a8ad50a92aa8bfc" + " " + "text-green-400 text-sm mb-2",
+                                                className: "jsx-7cd611d9cea76674" + " " + "text-green-400 text-sm mb-2",
                                                 children: "College"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/info/page.tsx",
@@ -446,7 +446,7 @@ function InfoPage() {
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                className: "jsx-2a8ad50a92aa8bfc" + " " + "text-white font-semibold text-lg",
+                                                className: "jsx-7cd611d9cea76674" + " " + "text-white font-semibold text-lg",
                                                 children: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$info$2f$team$2e$json__$28$json$29$__["default"].projectInfo.college
                                             }, void 0, false, {
                                                 fileName: "[project]/app/info/page.tsx",
@@ -460,10 +460,10 @@ function InfoPage() {
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "jsx-2a8ad50a92aa8bfc" + " " + "bg-green-950/50 rounded-xl p-5 border border-green-500/10",
+                                        className: "jsx-7cd611d9cea76674" + " " + "bg-green-950/50 rounded-xl p-5 border border-green-500/10",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                className: "jsx-2a8ad50a92aa8bfc" + " " + "text-green-400 text-sm mb-2",
+                                                className: "jsx-7cd611d9cea76674" + " " + "text-green-400 text-sm mb-2",
                                                 children: "Academic Year"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/info/page.tsx",
@@ -471,7 +471,7 @@ function InfoPage() {
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                className: "jsx-2a8ad50a92aa8bfc" + " " + "text-white font-semibold text-lg",
+                                                className: "jsx-7cd611d9cea76674" + " " + "text-white font-semibold text-lg",
                                                 children: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$info$2f$team$2e$json__$28$json$29$__["default"].projectInfo.year
                                             }, void 0, false, {
                                                 fileName: "[project]/app/info/page.tsx",
@@ -500,13 +500,13 @@ function InfoPage() {
                         style: {
                             animationDelay: "0.1s"
                         },
-                        className: "jsx-2a8ad50a92aa8bfc" + " " + "bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-green-500/20 animate-slideUp",
+                        className: "jsx-7cd611d9cea76674" + " " + "bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-green-500/20 animate-slideUp",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                className: "jsx-2a8ad50a92aa8bfc" + " " + "text-2xl font-bold text-white mb-6 flex items-center gap-3",
+                                className: "jsx-7cd611d9cea76674" + " " + "text-2xl font-bold text-white mb-6 flex items-center gap-3",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: "jsx-2a8ad50a92aa8bfc" + " " + "text-3xl",
+                                        className: "jsx-7cd611d9cea76674" + " " + "text-3xl",
                                         children: "👨‍🏫"
                                     }, void 0, false, {
                                         fileName: "[project]/app/info/page.tsx",
@@ -521,17 +521,17 @@ function InfoPage() {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "jsx-2a8ad50a92aa8bfc" + " " + "bg-gradient-to-br from-green-900/50 to-emerald-900/30 rounded-2xl p-6 border border-green-500/30 hover:border-green-500/50 transition-all hover:scale-[1.02] transform duration-300",
+                                className: "jsx-7cd611d9cea76674" + " " + "bg-gradient-to-br from-green-900/50 to-emerald-900/30 rounded-2xl p-6 border border-green-500/30 hover:border-green-500/50 transition-all hover:scale-[1.02] transform duration-300",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "jsx-2a8ad50a92aa8bfc" + " " + "flex flex-col md:flex-row items-center gap-6",
+                                    className: "jsx-7cd611d9cea76674" + " " + "flex flex-col md:flex-row items-center gap-6",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "jsx-2a8ad50a92aa8bfc" + " " + "relative",
+                                            className: "jsx-7cd611d9cea76674" + " " + "relative",
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "jsx-2a8ad50a92aa8bfc" + " " + "w-32 h-32 rounded-full bg-gradient-to-br from-green-500 to-emerald-500 p-1",
+                                                    className: "jsx-7cd611d9cea76674" + " " + "w-32 h-32 rounded-full bg-gradient-to-br from-green-500 to-emerald-500 p-1",
                                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "jsx-2a8ad50a92aa8bfc" + " " + "w-full h-full rounded-full bg-green-950 flex items-center justify-center text-5xl",
+                                                        className: "jsx-7cd611d9cea76674" + " " + "w-full h-full rounded-full bg-green-950 flex items-center justify-center text-5xl",
                                                         children: "👨‍🏫"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/info/page.tsx",
@@ -544,7 +544,7 @@ function InfoPage() {
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "jsx-2a8ad50a92aa8bfc" + " " + "absolute -bottom-2 -right-2 bg-green-500 text-white text-xs px-3 py-1 rounded-full font-semibold",
+                                                    className: "jsx-7cd611d9cea76674" + " " + "absolute -bottom-2 -right-2 bg-green-500 text-white text-xs px-3 py-1 rounded-full font-semibold",
                                                     children: "Guide"
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/info/page.tsx",
@@ -558,10 +558,10 @@ function InfoPage() {
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "jsx-2a8ad50a92aa8bfc" + " " + "flex-1 text-center md:text-left",
+                                            className: "jsx-7cd611d9cea76674" + " " + "flex-1 text-center md:text-left",
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
-                                                    className: "jsx-2a8ad50a92aa8bfc" + " " + "text-2xl font-bold text-white mb-2",
+                                                    className: "jsx-7cd611d9cea76674" + " " + "text-2xl font-bold text-white mb-2",
                                                     children: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$info$2f$team$2e$json__$28$json$29$__["default"].guide.name
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/info/page.tsx",
@@ -569,7 +569,7 @@ function InfoPage() {
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                    className: "jsx-2a8ad50a92aa8bfc" + " " + "text-green-300 text-lg mb-3",
+                                                    className: "jsx-7cd611d9cea76674" + " " + "text-green-300 text-lg mb-3",
                                                     children: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$info$2f$team$2e$json__$28$json$29$__["default"].guide.designation
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/info/page.tsx",
@@ -577,18 +577,18 @@ function InfoPage() {
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "jsx-2a8ad50a92aa8bfc" + " " + "space-y-2",
+                                                    className: "jsx-7cd611d9cea76674" + " " + "space-y-2",
                                                     children: [
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: "jsx-2a8ad50a92aa8bfc" + " " + "flex items-center gap-2 justify-center md:justify-start text-white/70",
+                                                            className: "jsx-7cd611d9cea76674" + " " + "flex items-center gap-2 justify-center md:justify-start text-white/70",
                                                             children: [
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                                                     fill: "currentColor",
                                                                     viewBox: "0 0 20 20",
-                                                                    className: "jsx-2a8ad50a92aa8bfc" + " " + "w-4 h-4",
+                                                                    className: "jsx-7cd611d9cea76674" + " " + "w-4 h-4",
                                                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                                         d: "M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z",
-                                                                        className: "jsx-2a8ad50a92aa8bfc"
+                                                                        className: "jsx-7cd611d9cea76674"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/app/info/page.tsx",
                                                                         lineNumber: 115,
@@ -600,7 +600,7 @@ function InfoPage() {
                                                                     columnNumber: 21
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                    className: "jsx-2a8ad50a92aa8bfc" + " " + "text-sm",
+                                                                    className: "jsx-7cd611d9cea76674" + " " + "text-sm",
                                                                     children: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$info$2f$team$2e$json__$28$json$29$__["default"].guide.department
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/app/info/page.tsx",
@@ -614,16 +614,16 @@ function InfoPage() {
                                                             columnNumber: 19
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: "jsx-2a8ad50a92aa8bfc" + " " + "flex items-center gap-2 justify-center md:justify-start text-white/70",
+                                                            className: "jsx-7cd611d9cea76674" + " " + "flex items-center gap-2 justify-center md:justify-start text-white/70",
                                                             children: [
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                                                     fill: "currentColor",
                                                                     viewBox: "0 0 20 20",
-                                                                    className: "jsx-2a8ad50a92aa8bfc" + " " + "w-4 h-4",
+                                                                    className: "jsx-7cd611d9cea76674" + " " + "w-4 h-4",
                                                                     children: [
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                                             d: "M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z",
-                                                                            className: "jsx-2a8ad50a92aa8bfc"
+                                                                            className: "jsx-7cd611d9cea76674"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/app/info/page.tsx",
                                                                             lineNumber: 121,
@@ -631,7 +631,7 @@ function InfoPage() {
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                                             d: "M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z",
-                                                                            className: "jsx-2a8ad50a92aa8bfc"
+                                                                            className: "jsx-7cd611d9cea76674"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/app/info/page.tsx",
                                                                             lineNumber: 122,
@@ -644,7 +644,7 @@ function InfoPage() {
                                                                     columnNumber: 21
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                    className: "jsx-2a8ad50a92aa8bfc" + " " + "text-sm",
+                                                                    className: "jsx-7cd611d9cea76674" + " " + "text-sm",
                                                                     children: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$info$2f$team$2e$json__$28$json$29$__["default"].guide.email
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/app/info/page.tsx",
@@ -690,13 +690,13 @@ function InfoPage() {
                         style: {
                             animationDelay: "0.2s"
                         },
-                        className: "jsx-2a8ad50a92aa8bfc" + " " + "bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-green-500/20 animate-slideUp",
+                        className: "jsx-7cd611d9cea76674" + " " + "bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-green-500/20 animate-slideUp",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                className: "jsx-2a8ad50a92aa8bfc" + " " + "text-2xl font-bold text-white mb-6 flex items-center gap-3",
+                                className: "jsx-7cd611d9cea76674" + " " + "text-2xl font-bold text-white mb-6 flex items-center gap-3",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: "jsx-2a8ad50a92aa8bfc" + " " + "text-3xl",
+                                        className: "jsx-7cd611d9cea76674" + " " + "text-3xl",
                                         children: "👥"
                                     }, void 0, false, {
                                         fileName: "[project]/app/info/page.tsx",
@@ -711,18 +711,18 @@ function InfoPage() {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "jsx-2a8ad50a92aa8bfc" + " " + "grid grid-cols-1 md:grid-cols-2 gap-6",
+                                className: "jsx-7cd611d9cea76674" + " " + "grid grid-cols-1 md:grid-cols-2 gap-6",
                                 children: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$info$2f$team$2e$json__$28$json$29$__["default"].students.map((student, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "jsx-2a8ad50a92aa8bfc" + " " + "bg-gradient-to-br from-green-900/50 to-emerald-900/30 rounded-2xl p-6 border border-green-500/30 hover:border-green-500/50 transition-all hover:scale-[1.02] transform duration-300",
+                                        className: "jsx-7cd611d9cea76674" + " " + "bg-gradient-to-br from-green-900/50 to-emerald-900/30 rounded-2xl p-6 border border-green-500/30 hover:border-green-500/50 transition-all hover:scale-[1.02] transform duration-300",
                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "jsx-2a8ad50a92aa8bfc" + " " + "flex items-start gap-4",
+                                            className: "jsx-7cd611d9cea76674" + " " + "flex items-start gap-4",
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "jsx-2a8ad50a92aa8bfc" + " " + "relative flex-shrink-0",
+                                                    className: "jsx-7cd611d9cea76674" + " " + "relative flex-shrink-0",
                                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "jsx-2a8ad50a92aa8bfc" + " " + "w-20 h-20 rounded-full bg-gradient-to-br from-green-500 to-emerald-500 p-1",
+                                                        className: "jsx-7cd611d9cea76674" + " " + "w-20 h-20 rounded-full bg-gradient-to-br from-green-500 to-emerald-500 p-1",
                                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: "jsx-2a8ad50a92aa8bfc" + " " + "w-full h-full rounded-full bg-green-950 flex items-center justify-center text-3xl",
+                                                            className: "jsx-7cd611d9cea76674" + " " + "w-full h-full rounded-full bg-green-950 flex items-center justify-center text-3xl",
                                                             children: "👤"
                                                         }, void 0, false, {
                                                             fileName: "[project]/app/info/page.tsx",
@@ -740,10 +740,10 @@ function InfoPage() {
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "jsx-2a8ad50a92aa8bfc" + " " + "flex-1 min-w-0",
+                                                    className: "jsx-7cd611d9cea76674" + " " + "flex-1 min-w-0",
                                                     children: [
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
-                                                            className: "jsx-2a8ad50a92aa8bfc" + " " + "text-xl font-bold text-white mb-1 truncate",
+                                                            className: "jsx-7cd611d9cea76674" + " " + "text-xl font-bold text-white mb-1 truncate",
                                                             children: student.name
                                                         }, void 0, false, {
                                                             fileName: "[project]/app/info/page.tsx",
@@ -751,7 +751,7 @@ function InfoPage() {
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                            className: "jsx-2a8ad50a92aa8bfc" + " " + "text-green-400 text-sm mb-3",
+                                                            className: "jsx-7cd611d9cea76674" + " " + "text-green-400 text-sm mb-3",
                                                             children: student.role
                                                         }, void 0, false, {
                                                             fileName: "[project]/app/info/page.tsx",
@@ -759,20 +759,20 @@ function InfoPage() {
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: "jsx-2a8ad50a92aa8bfc" + " " + "space-y-2 text-sm",
+                                                            className: "jsx-7cd611d9cea76674" + " " + "space-y-2 text-sm",
                                                             children: [
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                    className: "jsx-2a8ad50a92aa8bfc" + " " + "flex items-center gap-2 text-white/70",
+                                                                    className: "jsx-7cd611d9cea76674" + " " + "flex items-center gap-2 text-white/70",
                                                                     children: [
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                                                             fill: "currentColor",
                                                                             viewBox: "0 0 20 20",
-                                                                            className: "jsx-2a8ad50a92aa8bfc" + " " + "w-4 h-4 flex-shrink-0",
+                                                                            className: "jsx-7cd611d9cea76674" + " " + "w-4 h-4 flex-shrink-0",
                                                                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                                                 fillRule: "evenodd",
                                                                                 d: "M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z",
                                                                                 clipRule: "evenodd",
-                                                                                className: "jsx-2a8ad50a92aa8bfc"
+                                                                                className: "jsx-7cd611d9cea76674"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/app/info/page.tsx",
                                                                                 lineNumber: 162,
@@ -784,7 +784,7 @@ function InfoPage() {
                                                                             columnNumber: 25
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                            className: "jsx-2a8ad50a92aa8bfc" + " " + "truncate",
+                                                                            className: "jsx-7cd611d9cea76674" + " " + "truncate",
                                                                             children: student.rollNo
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/app/info/page.tsx",
@@ -798,15 +798,15 @@ function InfoPage() {
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                    className: "jsx-2a8ad50a92aa8bfc" + " " + "flex items-center gap-2 text-white/70",
+                                                                    className: "jsx-7cd611d9cea76674" + " " + "flex items-center gap-2 text-white/70",
                                                                     children: [
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                                                             fill: "currentColor",
                                                                             viewBox: "0 0 20 20",
-                                                                            className: "jsx-2a8ad50a92aa8bfc" + " " + "w-4 h-4 flex-shrink-0",
+                                                                            className: "jsx-7cd611d9cea76674" + " " + "w-4 h-4 flex-shrink-0",
                                                                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                                                 d: "M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z",
-                                                                                className: "jsx-2a8ad50a92aa8bfc"
+                                                                                className: "jsx-7cd611d9cea76674"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/app/info/page.tsx",
                                                                                 lineNumber: 169,
@@ -818,7 +818,7 @@ function InfoPage() {
                                                                             columnNumber: 25
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                            className: "jsx-2a8ad50a92aa8bfc" + " " + "truncate text-xs",
+                                                                            className: "jsx-7cd611d9cea76674" + " " + "truncate text-xs",
                                                                             children: student.department
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/app/info/page.tsx",
@@ -832,16 +832,16 @@ function InfoPage() {
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                    className: "jsx-2a8ad50a92aa8bfc" + " " + "flex items-center gap-2 text-white/70",
+                                                                    className: "jsx-7cd611d9cea76674" + " " + "flex items-center gap-2 text-white/70",
                                                                     children: [
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                                                             fill: "currentColor",
                                                                             viewBox: "0 0 20 20",
-                                                                            className: "jsx-2a8ad50a92aa8bfc" + " " + "w-4 h-4 flex-shrink-0",
+                                                                            className: "jsx-7cd611d9cea76674" + " " + "w-4 h-4 flex-shrink-0",
                                                                             children: [
                                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                                                     d: "M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z",
-                                                                                    className: "jsx-2a8ad50a92aa8bfc"
+                                                                                    className: "jsx-7cd611d9cea76674"
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/app/info/page.tsx",
                                                                                     lineNumber: 176,
@@ -849,7 +849,7 @@ function InfoPage() {
                                                                                 }, this),
                                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                                                     d: "M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z",
-                                                                                    className: "jsx-2a8ad50a92aa8bfc"
+                                                                                    className: "jsx-7cd611d9cea76674"
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/app/info/page.tsx",
                                                                                     lineNumber: 177,
@@ -862,7 +862,7 @@ function InfoPage() {
                                                                             columnNumber: 25
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                            className: "jsx-2a8ad50a92aa8bfc" + " " + "truncate text-xs",
+                                                                            className: "jsx-7cd611d9cea76674" + " " + "truncate text-xs",
                                                                             children: student.email
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/app/info/page.tsx",
@@ -913,13 +913,13 @@ function InfoPage() {
                         style: {
                             animationDelay: "0.3s"
                         },
-                        className: "jsx-2a8ad50a92aa8bfc" + " " + "bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-green-500/20 animate-slideUp",
+                        className: "jsx-7cd611d9cea76674" + " " + "bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-green-500/20 animate-slideUp",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                className: "jsx-2a8ad50a92aa8bfc" + " " + "text-2xl font-bold text-white mb-6 flex items-center gap-3",
+                                className: "jsx-7cd611d9cea76674" + " " + "text-2xl font-bold text-white mb-6 flex items-center gap-3",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: "jsx-2a8ad50a92aa8bfc" + " " + "text-3xl",
+                                        className: "jsx-7cd611d9cea76674" + " " + "text-3xl",
                                         children: "📖"
                                     }, void 0, false, {
                                         fileName: "[project]/app/info/page.tsx",
@@ -934,10 +934,10 @@ function InfoPage() {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "jsx-2a8ad50a92aa8bfc" + " " + "space-y-4 text-green-200 leading-relaxed",
+                                className: "jsx-7cd611d9cea76674" + " " + "space-y-4 text-green-200 leading-relaxed",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: "jsx-2a8ad50a92aa8bfc",
+                                        className: "jsx-7cd611d9cea76674",
                                         children: "AgriSense is an innovative Smart Agriculture Intelligence System designed to revolutionize farming practices through the integration of cutting-edge technologies like IoT, AI/ML, and real-time data analytics."
                                     }, void 0, false, {
                                         fileName: "[project]/app/info/page.tsx",
@@ -945,7 +945,7 @@ function InfoPage() {
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: "jsx-2a8ad50a92aa8bfc",
+                                        className: "jsx-7cd611d9cea76674",
                                         children: "Our platform provides farmers with real-time soil monitoring, AI-powered disease detection, and intelligent crop recommendations based on soil parameters. By leveraging modern web technologies and machine learning algorithms, we aim to increase agricultural productivity while promoting sustainable farming practices."
                                     }, void 0, false, {
                                         fileName: "[project]/app/info/page.tsx",
@@ -953,13 +953,13 @@ function InfoPage() {
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "jsx-2a8ad50a92aa8bfc" + " " + "grid grid-cols-1 md:grid-cols-3 gap-4 mt-6",
+                                        className: "jsx-7cd611d9cea76674" + " " + "grid grid-cols-1 md:grid-cols-3 gap-4 mt-6",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "jsx-2a8ad50a92aa8bfc" + " " + "bg-green-950/50 rounded-xl p-4 border border-green-500/10",
+                                                className: "jsx-7cd611d9cea76674" + " " + "bg-green-950/50 rounded-xl p-4 border border-green-500/10",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "jsx-2a8ad50a92aa8bfc" + " " + "text-3xl mb-2",
+                                                        className: "jsx-7cd611d9cea76674" + " " + "text-3xl mb-2",
                                                         children: "🌱"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/info/page.tsx",
@@ -967,7 +967,7 @@ function InfoPage() {
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
-                                                        className: "jsx-2a8ad50a92aa8bfc" + " " + "text-white font-semibold mb-1",
+                                                        className: "jsx-7cd611d9cea76674" + " " + "text-white font-semibold mb-1",
                                                         children: "IoT Integration"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/info/page.tsx",
@@ -975,7 +975,7 @@ function InfoPage() {
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                        className: "jsx-2a8ad50a92aa8bfc" + " " + "text-green-300 text-sm",
+                                                        className: "jsx-7cd611d9cea76674" + " " + "text-green-300 text-sm",
                                                         children: "Real-time sensor data collection and monitoring"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/info/page.tsx",
@@ -989,10 +989,10 @@ function InfoPage() {
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "jsx-2a8ad50a92aa8bfc" + " " + "bg-green-950/50 rounded-xl p-4 border border-green-500/10",
+                                                className: "jsx-7cd611d9cea76674" + " " + "bg-green-950/50 rounded-xl p-4 border border-green-500/10",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "jsx-2a8ad50a92aa8bfc" + " " + "text-3xl mb-2",
+                                                        className: "jsx-7cd611d9cea76674" + " " + "text-3xl mb-2",
                                                         children: "🤖"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/info/page.tsx",
@@ -1000,7 +1000,7 @@ function InfoPage() {
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
-                                                        className: "jsx-2a8ad50a92aa8bfc" + " " + "text-white font-semibold mb-1",
+                                                        className: "jsx-7cd611d9cea76674" + " " + "text-white font-semibold mb-1",
                                                         children: "AI-Powered"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/info/page.tsx",
@@ -1008,7 +1008,7 @@ function InfoPage() {
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                        className: "jsx-2a8ad50a92aa8bfc" + " " + "text-green-300 text-sm",
+                                                        className: "jsx-7cd611d9cea76674" + " " + "text-green-300 text-sm",
                                                         children: "Machine learning models for predictions and insights"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/info/page.tsx",
@@ -1022,10 +1022,10 @@ function InfoPage() {
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "jsx-2a8ad50a92aa8bfc" + " " + "bg-green-950/50 rounded-xl p-4 border border-green-500/10",
+                                                className: "jsx-7cd611d9cea76674" + " " + "bg-green-950/50 rounded-xl p-4 border border-green-500/10",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "jsx-2a8ad50a92aa8bfc" + " " + "text-3xl mb-2",
+                                                        className: "jsx-7cd611d9cea76674" + " " + "text-3xl mb-2",
                                                         children: "📱"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/info/page.tsx",
@@ -1033,7 +1033,7 @@ function InfoPage() {
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
-                                                        className: "jsx-2a8ad50a92aa8bfc" + " " + "text-white font-semibold mb-1",
+                                                        className: "jsx-7cd611d9cea76674" + " " + "text-white font-semibold mb-1",
                                                         children: "User-Friendly"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/info/page.tsx",
@@ -1041,7 +1041,7 @@ function InfoPage() {
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                        className: "jsx-2a8ad50a92aa8bfc" + " " + "text-green-300 text-sm",
+                                                        className: "jsx-7cd611d9cea76674" + " " + "text-green-300 text-sm",
                                                         children: "Intuitive interface for farmers and stakeholders"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/info/page.tsx",
@@ -1079,8 +1079,8 @@ function InfoPage() {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$styled$2d$jsx$2f$style$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                id: "2a8ad50a92aa8bfc",
-                children: "@keyframes fadeIn{0%{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)}}@keyframes slideUp{0%{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}.animate-fadeIn.jsx-2a8ad50a92aa8bfc{animation:.6s ease-out fadeIn}.animate-slideUp.jsx-2a8ad50a92aa8bfc{animation:.6s ease-out slideUp}"
+                id: "7cd611d9cea76674",
+                children: "@keyframes fadeIn{0%{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)}}@keyframes slideUp{0%{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}.animate-fadeIn.jsx-7cd611d9cea76674{animation:.6s ease-out fadeIn}.animate-slideUp.jsx-7cd611d9cea76674{animation:.6s ease-out slideUp}"
             }, void 0, false, void 0, this)
         ]
     }, void 0, true, {

@@ -26,7 +26,7 @@ export default function DataSourceSelector({
           <div className="relative space-y-2">
             <div className="text-3xl">🛰️</div>
             <div className="font-semibold text-white">
-              {fetching ? "📡 Fetching..." : "Fetch from Satellite"}
+              {fetching ? "📡 Fetching..." : "Fetch Data"}
             </div>
             <p className="text-emerald-200 text-sm">
               Live weather, soil, and location data

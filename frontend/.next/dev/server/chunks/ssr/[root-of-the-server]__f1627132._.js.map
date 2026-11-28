@@ -2,5 +2,5 @@
   "version": 3,
   "sources": [],
   "sections": [
-    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///Users/mrunalimalode/Desktop/work/Atharva-Malode/crop-recommendation/agrisense/frontend/app/page.tsx"],"sourcesContent":["import { redirect } from 'next/navigation'\n\nexport default function RootPage() {\n  redirect('/home')\n}"],"names":[],"mappings":";;;;AAAA;AAAA;;AAEe,SAAS;IACtB,IAAA,iMAAQ,EAAC;AACX"}}]
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/anush/OneDrive/Desktop/AI%20Crop%20Reccomendation%20System/agrisense/frontend/app/page.tsx"],"sourcesContent":["import { redirect } from 'next/navigation'\r\n\r\nexport default function RootPage() {\r\n  redirect('/home')\r\n}"],"names":[],"mappings":";;;;AAAA;AAAA;;AAEe,SAAS;IACtB,IAAA,iMAAQ,EAAC;AACX"}}]
 }

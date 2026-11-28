@@ -18,7 +18,7 @@ export default function LoginPage() {
     setLoading(true)
 
     setTimeout(() => {
-      if (email === "atharvamalode21@gmail.com" && password === "1234") {
+      if (email === "anushkabhujade9@gmail.com" && password === "1234") {
         // Store auth state (you can use cookies/localStorage in production)
         sessionStorage.setItem("isAuthenticated", "true")
         router.push("/home")
@@ -154,7 +154,7 @@ export default function LoginPage() {
               Demo Credentials
             </p>
             <div className="text-green-200/70 text-xs space-y-1 font-mono">
-              <p>Email: atharvamalode21@gmail.com</p>
+              <p>Email: anushkabhujade9@gmail.com</p>
               <p>Password: 1234</p>
             </div>
           </div>

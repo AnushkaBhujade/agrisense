@@ -1,3 +1,8 @@
 {
+  "/home/page": "app/home/page.js",
+  "/info/page": "app/info/page.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js",
+  "/prices/page": "app/prices/page.js",
   "/recommendation/page": "app/recommendation/page.js"
 }

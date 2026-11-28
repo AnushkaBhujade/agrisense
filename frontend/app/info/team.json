@@ -1,52 +1,52 @@
 {
   "projectInfo": {
     "title": "AgriSense - Smart Agriculture Intelligence System",
-    "department": "Computer Science and Engineering",
-    "college": "Priyadarshini College of Engineering",
+    "department": "Information Technology",
+    "college": "Yeshwantrao Chavan College of Engineering",
     "year": "2025-2026"
   },
   "guide": {
-    "name": "Dr. Rajesh Kumar",
-    "designation": "Associate Professor",
-    "department": "Computer Science and Engineering",
-    "email": "rajesh.kumar@pce.edu",
+    "name": "Ms. Pooja Dhawane",
+    "designation": "Assistant Professor",
+    "department": "Information Technology",
+    "email": "pooja.dhawane@ycce.in",
     "image": "/avatars/guide.png"
   },
   "students": [
     {
-      "name": "Atharva Malode",
-      "rollNo": "PCE2021001",
-      "department": "Computer Science and Engineering",
-      "college": "Priyadarshini College of Engineering",
-      "email": "atharvamalode21@gmail.com",
-      "role": "Full Stack Developer",
+      "name": "Anushka Bhujade",
+      "rollNo": "23070938",
+      "department": "Information Technology",
+      "college": "Yeshwantrao Chavan College of Engineering",
+      "email": "23070938@ycce.in",
+      "role": "Team Leader",
       "image": "/avatars/student1.png"
     },
     {
-      "name": "Priya Sharma",
-      "rollNo": "PCE2021002",
-      "department": "Computer Science and Engineering",
-      "college": "Priyadarshini College of Engineering",
-      "email": "priya.sharma@pce.edu",
-      "role": "AI/ML Engineer",
+      "name": "Jayesh Kapgate",
+      "rollNo": "23070",
+      "department": "Information Technology",
+      "college": "Yeshwantrao Chavan College of Engineering",
+      "email": "23070@ycce.in",
+      "role": "Team Member",
       "image": "/avatars/student2.png"
     },
     {
-      "name": "Rahul Deshmukh",
-      "rollNo": "PCE2021003",
-      "department": "Computer Science and Engineering",
-      "college": "Priyadarshini College of Engineering",
-      "email": "rahul.deshmukh@pce.edu",
-      "role": "IoT Specialist",
+      "name": "Mohhamad Shaad Affandi",
+      "rollNo": "23070660",
+      "department": "Information Technology",
+      "college": "Yeshwantrao Chavan College of Engineering",
+      "email": "23070660@ycce.in",
+      "role": "Team Member",
       "image": "/avatars/student3.png"
     },
     {
-      "name": "Sneha Patil",
-      "rollNo": "PCE2021004",
-      "department": "Computer Science and Engineering",
-      "college": "Priyadarshini College of Engineering",
-      "email": "sneha.patil@pce.edu",
-      "role": "UI/UX Designer",
+      "name": "Sanjeevni Kawade",
+      "rollNo": "23070",
+      "department": "Information Technology",
+      "college": "Yeshwantrao Chavan College of Engineering",
+      "email": "23070@ycce.in",
+      "role": "Team Member",
       "image": "/avatars/student4.png"
     }
   ]

@@ -7,7 +7,7 @@ import { useMandiPrices } from "@/hooks/useMandiPrices"
 
 export default function MarketPage() {
 
-  const { data, loading, error, fetchPrices } = useMandiPrices()
+  const { data, loading, fetchPrices } = useMandiPrices()
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-green-950 via-green-900 to-green-950">
@@ -26,11 +26,6 @@ export default function MarketPage() {
         {/* Loading */}
         {loading && (
           <p className="text-green-300 mt-6">Loading prices...</p>
-        )}
-
-        {/* Error */}
-        {error && (
-          <p className="text-red-400 mt-6">Failed to fetch data</p>
         )}
 
         {/* Data */}

@@ -1049,13 +1049,13 @@ function HomePage() {
         return null;
     }
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "jsx-99035dfe67fb9465" + " " + "min-h-screen bg-gradient-to-br from-green-950 via-green-900 to-green-950",
+        className: "jsx-22be321922935bae" + " " + "min-h-screen bg-gradient-to-br from-green-950 via-green-900 to-green-950",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "jsx-99035dfe67fb9465" + " " + "absolute inset-0 overflow-hidden pointer-events-none",
+                className: "jsx-22be321922935bae" + " " + "absolute inset-0 overflow-hidden pointer-events-none",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "jsx-99035dfe67fb9465" + " " + "absolute top-20 left-10 w-72 h-72 bg-green-500/5 rounded-full blur-3xl animate-pulse"
+                        className: "jsx-22be321922935bae" + " " + "absolute top-20 left-10 w-72 h-72 bg-green-500/5 rounded-full blur-3xl animate-pulse"
                     }, void 0, false, {
                         fileName: "[project]/app/home/page.tsx",
                         lineNumber: 52,
@@ -1065,7 +1065,7 @@ function HomePage() {
                         style: {
                             animationDelay: "1s"
                         },
-                        className: "jsx-99035dfe67fb9465" + " " + "absolute bottom-20 right-10 w-96 h-96 bg-emerald-500/5 rounded-full blur-3xl animate-pulse"
+                        className: "jsx-22be321922935bae" + " " + "absolute bottom-20 right-10 w-96 h-96 bg-emerald-500/5 rounded-full blur-3xl animate-pulse"
                     }, void 0, false, {
                         fileName: "[project]/app/home/page.tsx",
                         lineNumber: 53,
@@ -1083,13 +1083,13 @@ function HomePage() {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
-                className: "jsx-99035dfe67fb9465" + " " + "relative max-w-7xl mx-auto px-4 py-8 space-y-8",
+                className: "jsx-22be321922935bae" + " " + "relative max-w-7xl mx-auto px-4 py-8 space-y-8",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "jsx-99035dfe67fb9465" + " " + "text-center mb-8 animate-fadeIn",
+                        className: "jsx-22be321922935bae" + " " + "text-center mb-8 animate-fadeIn",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                className: "jsx-99035dfe67fb9465" + " " + "text-4xl font-bold text-white mb-3",
+                                className: "jsx-22be321922935bae" + " " + "text-4xl font-bold text-white mb-3",
                                 children: "Welcome to Your Dashboard 🌾"
                             }, void 0, false, {
                                 fileName: "[project]/app/home/page.tsx",
@@ -1097,7 +1097,7 @@ function HomePage() {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                className: "jsx-99035dfe67fb9465" + " " + "text-green-300 text-lg",
+                                className: "jsx-22be321922935bae" + " " + "text-green-300 text-lg",
                                 children: "Real-time soil monitoring and agricultural insights"
                             }, void 0, false, {
                                 fileName: "[project]/app/home/page.tsx",
@@ -1111,13 +1111,13 @@ function HomePage() {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "jsx-99035dfe67fb9465" + " " + "grid grid-cols-1 lg:grid-cols-12 gap-6",
+                        className: "jsx-22be321922935bae" + " " + "grid grid-cols-1 lg:grid-cols-12 gap-6",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "jsx-99035dfe67fb9465" + " " + "lg:col-span-9 space-y-6",
+                                className: "jsx-22be321922935bae" + " " + "lg:col-span-9 space-y-6",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "jsx-99035dfe67fb9465" + " " + "grid grid-cols-1 md:grid-cols-2 gap-6 animate-slideUp",
+                                        className: "jsx-22be321922935bae" + " " + "grid grid-cols-1 md:grid-cols-2 gap-6 animate-slideUp",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$GovernmentSchemes$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                                                 fileName: "[project]/app/home/page.tsx",
@@ -1126,20 +1126,20 @@ function HomePage() {
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                 onClick: ()=>router.push('/recommendation'),
-                                                className: "jsx-99035dfe67fb9465" + " " + "group relative bg-gradient-to-br from-emerald-600/30 to-green-600/30 hover:from-emerald-600/40 hover:to-green-600/40 rounded-3xl p-8 border-2 border-emerald-500/40 hover:border-emerald-400/60 text-left transition-all duration-500 hover:scale-105 transform hover:shadow-2xl hover:shadow-emerald-500/30 overflow-hidden",
+                                                className: "jsx-22be321922935bae" + " " + "group relative bg-gradient-to-br from-emerald-600/30 to-green-600/30 hover:from-emerald-600/40 hover:to-green-600/40 rounded-3xl p-8 border-2 border-emerald-500/40 hover:border-emerald-400/60 text-left transition-all duration-500 hover:scale-105 transform hover:shadow-2xl hover:shadow-emerald-500/30 overflow-hidden",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "jsx-99035dfe67fb9465" + " " + "absolute top-0 right-0 w-32 h-32 bg-emerald-400/10 rounded-full blur-3xl group-hover:bg-emerald-400/20 transition-all duration-500"
+                                                        className: "jsx-22be321922935bae" + " " + "absolute top-0 right-0 w-32 h-32 bg-emerald-400/10 rounded-full blur-3xl group-hover:bg-emerald-400/20 transition-all duration-500"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/home/page.tsx",
                                                         lineNumber: 80,
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "jsx-99035dfe67fb9465" + " " + "relative",
+                                                        className: "jsx-22be321922935bae" + " " + "relative",
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                className: "jsx-99035dfe67fb9465" + " " + "text-7xl mb-6 group-hover:scale-110 transition-transform duration-500 group-hover:rotate-6",
+                                                                className: "jsx-22be321922935bae" + " " + "text-7xl mb-6 group-hover:scale-110 transition-transform duration-500 group-hover:rotate-6",
                                                                 children: "🌾"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/home/page.tsx",
@@ -1147,7 +1147,7 @@ function HomePage() {
                                                                 columnNumber: 19
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                                                className: "jsx-99035dfe67fb9465" + " " + "text-3xl font-bold text-white mb-3",
+                                                                className: "jsx-22be321922935bae" + " " + "text-3xl font-bold text-white mb-3",
                                                                 children: "Crop Recommendation"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/home/page.tsx",
@@ -1155,7 +1155,7 @@ function HomePage() {
                                                                 columnNumber: 19
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                                className: "jsx-99035dfe67fb9465" + " " + "text-emerald-200 text-base mb-6",
+                                                                className: "jsx-22be321922935bae" + " " + "text-emerald-200 text-base mb-6",
                                                                 children: "Get smart crop suggestions based on soil conditions and climate data"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/home/page.tsx",
@@ -1163,10 +1163,10 @@ function HomePage() {
                                                                 columnNumber: 19
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                className: "jsx-99035dfe67fb9465" + " " + "flex items-center gap-3 text-emerald-300 font-semibold",
+                                                                className: "jsx-22be321922935bae" + " " + "flex items-center gap-3 text-emerald-300 font-semibold",
                                                                 children: [
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                        className: "jsx-99035dfe67fb9465",
+                                                                        className: "jsx-22be321922935bae",
                                                                         children: "Get Recommendations"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/app/home/page.tsx",
@@ -1177,13 +1177,13 @@ function HomePage() {
                                                                         fill: "none",
                                                                         stroke: "currentColor",
                                                                         viewBox: "0 0 24 24",
-                                                                        className: "jsx-99035dfe67fb9465" + " " + "w-5 h-5 group-hover:translate-x-2 transition-transform duration-300",
+                                                                        className: "jsx-22be321922935bae" + " " + "w-5 h-5 group-hover:translate-x-2 transition-transform duration-300",
                                                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                                             strokeLinecap: "round",
                                                                             strokeLinejoin: "round",
                                                                             strokeWidth: "2",
                                                                             d: "M13 7l5 5m0 0l-5 5m5-5H6",
-                                                                            className: "jsx-99035dfe67fb9465"
+                                                                            className: "jsx-22be321922935bae"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/app/home/page.tsx",
                                                                             lineNumber: 88,
@@ -1222,7 +1222,7 @@ function HomePage() {
                                         style: {
                                             animationDelay: "0.2s"
                                         },
-                                        className: "jsx-99035dfe67fb9465" + " " + "animate-slideUp",
+                                        className: "jsx-22be321922935bae" + " " + "animate-slideUp",
                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$WeatherCard$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
                                             lat: FARM_LAT,
                                             lon: FARM_LON
@@ -1246,24 +1246,24 @@ function HomePage() {
                                 style: {
                                     animationDelay: "0.1s"
                                 },
-                                className: "jsx-99035dfe67fb9465" + " " + "lg:col-span-3 space-y-6 animate-slideUp",
+                                className: "jsx-22be321922935bae" + " " + "lg:col-span-3 space-y-6 animate-slideUp",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                         onClick: ()=>router.push('/contact'),
-                                        className: "jsx-99035dfe67fb9465" + " " + "group w-full bg-gradient-to-br from-purple-600/30 to-pink-600/30 hover:from-purple-600/40 hover:to-pink-600/40 rounded-2xl p-6 border-2 border-purple-500/40 hover:border-purple-400/60 text-center transition-all duration-500 hover:scale-105 transform hover:shadow-2xl hover:shadow-purple-500/30 relative overflow-hidden",
+                                        className: "jsx-22be321922935bae" + " " + "group w-full bg-gradient-to-br from-purple-600/30 to-pink-600/30 hover:from-purple-600/40 hover:to-pink-600/40 rounded-2xl p-6 border-2 border-purple-500/40 hover:border-purple-400/60 text-center transition-all duration-500 hover:scale-105 transform hover:shadow-2xl hover:shadow-purple-500/30 relative overflow-hidden",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "jsx-99035dfe67fb9465" + " " + "absolute inset-0 bg-gradient-to-br from-purple-400/0 to-pink-400/0 group-hover:from-purple-400/10 group-hover:to-pink-400/10 transition-all duration-500"
+                                                className: "jsx-22be321922935bae" + " " + "absolute inset-0 bg-gradient-to-br from-purple-400/0 to-pink-400/0 group-hover:from-purple-400/10 group-hover:to-pink-400/10 transition-all duration-500"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/home/page.tsx",
                                                 lineNumber: 108,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "jsx-99035dfe67fb9465" + " " + "relative",
+                                                className: "jsx-22be321922935bae" + " " + "relative",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "jsx-99035dfe67fb9465" + " " + "text-6xl mb-4 group-hover:scale-110 transition-transform duration-500 group-hover:rotate-12",
+                                                        className: "jsx-22be321922935bae" + " " + "text-6xl mb-4 group-hover:scale-110 transition-transform duration-500 group-hover:rotate-12",
                                                         children: "💬"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/home/page.tsx",
@@ -1271,7 +1271,7 @@ function HomePage() {
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                                        className: "jsx-99035dfe67fb9465" + " " + "text-2xl font-bold text-white mb-2",
+                                                        className: "jsx-22be321922935bae" + " " + "text-2xl font-bold text-white mb-2",
                                                         children: "Contact Us"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/home/page.tsx",
@@ -1279,7 +1279,7 @@ function HomePage() {
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                        className: "jsx-99035dfe67fb9465" + " " + "text-purple-200 text-sm mb-4",
+                                                        className: "jsx-22be321922935bae" + " " + "text-purple-200 text-sm mb-4",
                                                         children: "Get in touch with our experts"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/home/page.tsx",
@@ -1287,10 +1287,10 @@ function HomePage() {
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "jsx-99035dfe67fb9465" + " " + "flex items-center justify-center gap-2 text-purple-300 font-semibold text-sm",
+                                                        className: "jsx-22be321922935bae" + " " + "flex items-center justify-center gap-2 text-purple-300 font-semibold text-sm",
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                className: "jsx-99035dfe67fb9465",
+                                                                className: "jsx-22be321922935bae",
                                                                 children: "Connect"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/home/page.tsx",
@@ -1301,13 +1301,13 @@ function HomePage() {
                                                                 fill: "none",
                                                                 stroke: "currentColor",
                                                                 viewBox: "0 0 24 24",
-                                                                className: "jsx-99035dfe67fb9465" + " " + "w-4 h-4 group-hover:translate-x-1 transition-transform",
+                                                                className: "jsx-22be321922935bae" + " " + "w-4 h-4 group-hover:translate-x-1 transition-transform",
                                                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                                     strokeLinecap: "round",
                                                                     strokeLinejoin: "round",
                                                                     strokeWidth: "2",
                                                                     d: "M9 5l7 7-7 7",
-                                                                    className: "jsx-99035dfe67fb9465"
+                                                                    className: "jsx-22be321922935bae"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/app/home/page.tsx",
                                                                     lineNumber: 116,
@@ -1338,20 +1338,20 @@ function HomePage() {
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                         onClick: ()=>router.push('/prices'),
-                                        className: "jsx-99035dfe67fb9465" + " " + "group w-full bg-gradient-to-br from-yellow-600/30 to-orange-600/30 hover:from-yellow-600/40 hover:to-orange-600/40 rounded-2xl p-6 border-2 border-yellow-500/40 hover:border-yellow-400/60 text-center transition-all duration-500 hover:scale-105 transform hover:shadow-2xl hover:shadow-yellow-500/30 relative overflow-hidden",
+                                        className: "jsx-22be321922935bae" + " " + "group w-full bg-gradient-to-br from-yellow-600/30 to-orange-600/30 hover:from-yellow-600/40 hover:to-orange-600/40 rounded-2xl p-6 border-2 border-yellow-500/40 hover:border-yellow-400/60 text-center transition-all duration-500 hover:scale-105 transform hover:shadow-2xl hover:shadow-yellow-500/30 relative overflow-hidden",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "jsx-99035dfe67fb9465" + " " + "absolute inset-0 bg-gradient-to-br from-yellow-400/0 to-orange-400/0 group-hover:from-yellow-400/10 group-hover:to-orange-400/10 transition-all duration-500"
+                                                className: "jsx-22be321922935bae" + " " + "absolute inset-0 bg-gradient-to-br from-yellow-400/0 to-orange-400/0 group-hover:from-yellow-400/10 group-hover:to-orange-400/10 transition-all duration-500"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/home/page.tsx",
                                                 lineNumber: 127,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "jsx-99035dfe67fb9465" + " " + "relative",
+                                                className: "jsx-22be321922935bae" + " " + "relative",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "jsx-99035dfe67fb9465" + " " + "text-6xl mb-4 group-hover:scale-110 transition-transform duration-500 group-hover:rotate-12",
+                                                        className: "jsx-22be321922935bae" + " " + "text-6xl mb-4 group-hover:scale-110 transition-transform duration-500 group-hover:rotate-12",
                                                         children: "💰"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/home/page.tsx",
@@ -1359,7 +1359,7 @@ function HomePage() {
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                                        className: "jsx-99035dfe67fb9465" + " " + "text-2xl font-bold text-white mb-2",
+                                                        className: "jsx-22be321922935bae" + " " + "text-2xl font-bold text-white mb-2",
                                                         children: "Crop Prices"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/home/page.tsx",
@@ -1367,7 +1367,7 @@ function HomePage() {
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                        className: "jsx-99035dfe67fb9465" + " " + "text-yellow-200 text-sm mb-4",
+                                                        className: "jsx-22be321922935bae" + " " + "text-yellow-200 text-sm mb-4",
                                                         children: "Live market rates across India"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/home/page.tsx",
@@ -1375,10 +1375,10 @@ function HomePage() {
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "jsx-99035dfe67fb9465" + " " + "flex items-center justify-center gap-2 text-yellow-300 font-semibold text-sm",
+                                                        className: "jsx-22be321922935bae" + " " + "flex items-center justify-center gap-2 text-yellow-300 font-semibold text-sm",
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                className: "jsx-99035dfe67fb9465",
+                                                                className: "jsx-22be321922935bae",
                                                                 children: "View Prices"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/home/page.tsx",
@@ -1389,13 +1389,13 @@ function HomePage() {
                                                                 fill: "none",
                                                                 stroke: "currentColor",
                                                                 viewBox: "0 0 24 24",
-                                                                className: "jsx-99035dfe67fb9465" + " " + "w-4 h-4 group-hover:translate-x-1 transition-transform",
+                                                                className: "jsx-22be321922935bae" + " " + "w-4 h-4 group-hover:translate-x-1 transition-transform",
                                                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                                     strokeLinecap: "round",
                                                                     strokeLinejoin: "round",
                                                                     strokeWidth: "2",
                                                                     d: "M9 5l7 7-7 7",
-                                                                    className: "jsx-99035dfe67fb9465"
+                                                                    className: "jsx-22be321922935bae"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/app/home/page.tsx",
                                                                     lineNumber: 135,
@@ -1425,22 +1425,22 @@ function HomePage() {
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "jsx-99035dfe67fb9465" + " " + "bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-green-500/20",
+                                        className: "jsx-22be321922935bae" + " " + "bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-green-500/20",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
-                                                className: "jsx-99035dfe67fb9465" + " " + "text-lg font-semibold text-white mb-4 flex items-center gap-2",
+                                                className: "jsx-22be321922935bae" + " " + "text-lg font-semibold text-white mb-4 flex items-center gap-2",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                                         fill: "none",
                                                         stroke: "currentColor",
                                                         viewBox: "0 0 24 24",
-                                                        className: "jsx-99035dfe67fb9465" + " " + "w-5 h-5 text-green-400",
+                                                        className: "jsx-22be321922935bae" + " " + "w-5 h-5 text-green-400",
                                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                             strokeLinecap: "round",
                                                             strokeLinejoin: "round",
                                                             strokeWidth: "2",
                                                             d: "M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z",
-                                                            className: "jsx-99035dfe67fb9465"
+                                                            className: "jsx-22be321922935bae"
                                                         }, void 0, false, {
                                                             fileName: "[project]/app/home/page.tsx",
                                                             lineNumber: 145,
@@ -1459,13 +1459,13 @@ function HomePage() {
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "jsx-99035dfe67fb9465" + " " + "space-y-3",
+                                                className: "jsx-22be321922935bae" + " " + "space-y-3",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "jsx-99035dfe67fb9465" + " " + "flex justify-between items-center p-3 bg-green-950/50 rounded-lg",
+                                                        className: "jsx-22be321922935bae" + " " + "flex justify-between items-center p-3 bg-green-950/50 rounded-lg",
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                className: "jsx-99035dfe67fb9465" + " " + "text-green-300 text-sm",
+                                                                className: "jsx-22be321922935bae" + " " + "text-green-300 text-sm",
                                                                 children: "Active Fields"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/home/page.tsx",
@@ -1473,7 +1473,7 @@ function HomePage() {
                                                                 columnNumber: 19
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                className: "jsx-99035dfe67fb9465" + " " + "text-white font-bold text-lg",
+                                                                className: "jsx-22be321922935bae" + " " + "text-white font-bold text-lg",
                                                                 children: "4"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/home/page.tsx",
@@ -1487,10 +1487,10 @@ function HomePage() {
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "jsx-99035dfe67fb9465" + " " + "flex justify-between items-center p-3 bg-green-950/50 rounded-lg",
+                                                        className: "jsx-22be321922935bae" + " " + "flex justify-between items-center p-3 bg-green-950/50 rounded-lg",
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                className: "jsx-99035dfe67fb9465" + " " + "text-green-300 text-sm",
+                                                                className: "jsx-22be321922935bae" + " " + "text-green-300 text-sm",
                                                                 children: "Avg Moisture"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/home/page.tsx",
@@ -1498,7 +1498,7 @@ function HomePage() {
                                                                 columnNumber: 19
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                className: "jsx-99035dfe67fb9465" + " " + "text-white font-bold text-lg",
+                                                                className: "jsx-22be321922935bae" + " " + "text-white font-bold text-lg",
                                                                 children: "41.5%"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/home/page.tsx",
@@ -1512,10 +1512,10 @@ function HomePage() {
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "jsx-99035dfe67fb9465" + " " + "flex justify-between items-center p-3 bg-green-950/50 rounded-lg",
+                                                        className: "jsx-22be321922935bae" + " " + "flex justify-between items-center p-3 bg-green-950/50 rounded-lg",
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                className: "jsx-99035dfe67fb9465" + " " + "text-green-300 text-sm",
+                                                                className: "jsx-22be321922935bae" + " " + "text-green-300 text-sm",
                                                                 children: "Avg Temp"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/home/page.tsx",
@@ -1523,7 +1523,7 @@ function HomePage() {
                                                                 columnNumber: 19
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                className: "jsx-99035dfe67fb9465" + " " + "text-white font-bold text-lg",
+                                                                className: "jsx-22be321922935bae" + " " + "text-white font-bold text-lg",
                                                                 children: "24.5°C"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/home/page.tsx",
@@ -1567,8 +1567,8 @@ function HomePage() {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$styled$2d$jsx$2f$style$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                id: "99035dfe67fb9465",
-                children: "@keyframes fadeIn{0%{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)}}@keyframes slideUp{0%{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}.animate-fadeIn.jsx-99035dfe67fb9465{animation:.6s ease-out fadeIn}.animate-slideUp.jsx-99035dfe67fb9465{animation:.6s ease-out slideUp}"
+                id: "22be321922935bae",
+                children: "@keyframes fadeIn{0%{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)}}@keyframes slideUp{0%{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}.animate-fadeIn.jsx-22be321922935bae{animation:.6s ease-out fadeIn}.animate-slideUp.jsx-22be321922935bae{animation:.6s ease-out slideUp}"
             }, void 0, false, void 0, this)
         ]
     }, void 0, true, {

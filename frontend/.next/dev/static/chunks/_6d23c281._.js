@@ -270,13 +270,13 @@ function ContactPage() {
         }
     };
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "jsx-501f2647c29e5442" + " " + "min-h-screen bg-gradient-to-br from-green-950 via-green-900 to-green-950",
+        className: "jsx-194316a312e18de6" + " " + "min-h-screen bg-gradient-to-br from-green-950 via-green-900 to-green-950",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "jsx-501f2647c29e5442" + " " + "absolute inset-0 overflow-hidden pointer-events-none",
+                className: "jsx-194316a312e18de6" + " " + "absolute inset-0 overflow-hidden pointer-events-none",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "jsx-501f2647c29e5442" + " " + "absolute top-20 left-10 w-72 h-72 bg-green-500/5 rounded-full blur-3xl animate-pulse"
+                        className: "jsx-194316a312e18de6" + " " + "absolute top-20 left-10 w-72 h-72 bg-green-500/5 rounded-full blur-3xl animate-pulse"
                     }, void 0, false, {
                         fileName: "[project]/app/contact/page.tsx",
                         lineNumber: 65,
@@ -286,7 +286,7 @@ function ContactPage() {
                         style: {
                             animationDelay: "1s"
                         },
-                        className: "jsx-501f2647c29e5442" + " " + "absolute bottom-20 right-10 w-96 h-96 bg-emerald-500/5 rounded-full blur-3xl animate-pulse"
+                        className: "jsx-194316a312e18de6" + " " + "absolute bottom-20 right-10 w-96 h-96 bg-emerald-500/5 rounded-full blur-3xl animate-pulse"
                     }, void 0, false, {
                         fileName: "[project]/app/contact/page.tsx",
                         lineNumber: 66,
@@ -304,13 +304,13 @@ function ContactPage() {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
-                className: "jsx-501f2647c29e5442" + " " + "relative max-w-6xl mx-auto px-4 py-8",
+                className: "jsx-194316a312e18de6" + " " + "relative max-w-6xl mx-auto px-4 py-8",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "jsx-501f2647c29e5442" + " " + "text-center mb-12 animate-fadeIn",
+                        className: "jsx-194316a312e18de6" + " " + "text-center mb-12 animate-fadeIn",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "jsx-501f2647c29e5442" + " " + "inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-green-500 to-emerald-500 rounded-full mb-6 shadow-2xl animate-bounce-slow",
+                                className: "jsx-194316a312e18de6" + " " + "inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-green-500 to-emerald-500 rounded-full mb-6 shadow-2xl animate-bounce-slow",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$bug$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Bug$3e$__["Bug"], {
                                     className: "w-10 h-10 text-white"
                                 }, void 0, false, {
@@ -324,7 +324,7 @@ function ContactPage() {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                className: "jsx-501f2647c29e5442" + " " + "text-4xl md:text-5xl font-bold text-white mb-4",
+                                className: "jsx-194316a312e18de6" + " " + "text-4xl md:text-5xl font-bold text-white mb-4",
                                 children: "Get in Touch"
                             }, void 0, false, {
                                 fileName: "[project]/app/contact/page.tsx",
@@ -332,7 +332,7 @@ function ContactPage() {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                className: "jsx-501f2647c29e5442" + " " + "text-green-300 text-xl",
+                                className: "jsx-194316a312e18de6" + " " + "text-green-300 text-xl",
                                 children: "We're here to help protect your crops"
                             }, void 0, false, {
                                 fileName: "[project]/app/contact/page.tsx",
@@ -346,7 +346,7 @@ function ContactPage() {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "jsx-501f2647c29e5442" + " " + "flex gap-4 justify-center flex-wrap mb-10",
+                        className: "jsx-194316a312e18de6" + " " + "flex gap-4 justify-center flex-wrap mb-10",
                         children: [
                             {
                                 id: 'message',
@@ -365,7 +365,7 @@ function ContactPage() {
                             }
                         ].map((tab)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                 onClick: ()=>setActiveTab(tab.id),
-                                className: "jsx-501f2647c29e5442" + " " + `flex items-center gap-3 px-8 py-4 rounded-2xl font-semibold transition-all duration-300 transform ${activeTab === tab.id ? 'bg-gradient-to-r from-green-600 to-emerald-600 text-white shadow-2xl scale-110 border border-green-500/50' : 'bg-white/5 text-green-300 hover:bg-white/10 shadow-lg hover:scale-105 border border-green-500/20'}`,
+                                className: "jsx-194316a312e18de6" + " " + `flex items-center gap-3 px-8 py-4 rounded-2xl font-semibold transition-all duration-300 transform ${activeTab === tab.id ? 'bg-gradient-to-r from-green-600 to-emerald-600 text-white shadow-2xl scale-110 border border-green-500/50' : 'bg-white/5 text-green-300 hover:bg-white/10 shadow-lg hover:scale-105 border border-green-500/20'}`,
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(tab.icon, {
                                         className: "w-6 h-6"
@@ -387,16 +387,16 @@ function ContactPage() {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "jsx-501f2647c29e5442" + " " + "space-y-8",
+                        className: "jsx-194316a312e18de6" + " " + "space-y-8",
                         children: [
                             activeTab === 'message' && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "jsx-501f2647c29e5442" + " " + "bg-white/5 backdrop-blur-sm rounded-3xl shadow-2xl p-8 md:p-12 border border-green-500/20 animate-slideUp",
+                                className: "jsx-194316a312e18de6" + " " + "bg-white/5 backdrop-blur-sm rounded-3xl shadow-2xl p-8 md:p-12 border border-green-500/20 animate-slideUp",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                        className: "jsx-501f2647c29e5442" + " " + "text-3xl font-bold text-white mb-8 flex items-center gap-4",
+                                        className: "jsx-194316a312e18de6" + " " + "text-3xl font-bold text-white mb-8 flex items-center gap-4",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "jsx-501f2647c29e5442" + " " + "p-3 bg-gradient-to-br from-green-600 to-emerald-600 rounded-2xl",
+                                                className: "jsx-194316a312e18de6" + " " + "p-3 bg-gradient-to-br from-green-600 to-emerald-600 rounded-2xl",
                                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$message$2d$circle$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__MessageCircle$3e$__["MessageCircle"], {
                                                     className: "w-8 h-8 text-white"
                                                 }, void 0, false, {
@@ -417,7 +417,7 @@ function ContactPage() {
                                         columnNumber: 15
                                     }, this),
                                     submitSuccess && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "jsx-501f2647c29e5442" + " " + "mb-6 p-4 bg-green-500/20 border-2 border-green-500/50 rounded-2xl flex items-center gap-3 animate-slideIn",
+                                        className: "jsx-194316a312e18de6" + " " + "mb-6 p-4 bg-green-500/20 border-2 border-green-500/50 rounded-2xl flex items-center gap-3 animate-slideIn",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$circle$2d$check$2d$big$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__CheckCircle$3e$__["CheckCircle"], {
                                                 className: "w-6 h-6 text-green-400"
@@ -427,7 +427,7 @@ function ContactPage() {
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                className: "jsx-501f2647c29e5442" + " " + "text-green-300 font-medium",
+                                                className: "jsx-194316a312e18de6" + " " + "text-green-300 font-medium",
                                                 children: "Message sent successfully! We'll respond within 24 hours."
                                             }, void 0, false, {
                                                 fileName: "[project]/app/contact/page.tsx",
@@ -442,13 +442,13 @@ function ContactPage() {
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
                                         onSubmit: handleSubmit,
-                                        className: "jsx-501f2647c29e5442" + " " + "space-y-6",
+                                        className: "jsx-194316a312e18de6" + " " + "space-y-6",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "jsx-501f2647c29e5442",
+                                                className: "jsx-194316a312e18de6",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                                        className: "jsx-501f2647c29e5442" + " " + "block text-green-200 font-semibold mb-3 text-lg",
+                                                        className: "jsx-194316a312e18de6" + " " + "block text-green-200 font-semibold mb-3 text-lg",
                                                         children: "Your Name"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/contact/page.tsx",
@@ -464,7 +464,7 @@ function ContactPage() {
                                                             }),
                                                         placeholder: "John Farmer",
                                                         required: true,
-                                                        className: "jsx-501f2647c29e5442" + " " + "w-full px-6 py-4 bg-white/10 border-2 border-green-500/30 rounded-2xl text-white placeholder-green-300/50 focus:border-green-500 focus:ring-4 focus:ring-green-500/20 outline-none transition-all"
+                                                        className: "jsx-194316a312e18de6" + " " + "w-full px-6 py-4 bg-white/10 border-2 border-green-500/30 rounded-2xl text-white placeholder-green-300/50 focus:border-green-500 focus:ring-4 focus:ring-green-500/20 outline-none transition-all"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/contact/page.tsx",
                                                         lineNumber: 126,
@@ -477,10 +477,10 @@ function ContactPage() {
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "jsx-501f2647c29e5442",
+                                                className: "jsx-194316a312e18de6",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                                        className: "jsx-501f2647c29e5442" + " " + "block text-green-200 font-semibold mb-3 text-lg",
+                                                        className: "jsx-194316a312e18de6" + " " + "block text-green-200 font-semibold mb-3 text-lg",
                                                         children: "Email Address"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/contact/page.tsx",
@@ -496,7 +496,7 @@ function ContactPage() {
                                                             }),
                                                         placeholder: "john@example.com",
                                                         required: true,
-                                                        className: "jsx-501f2647c29e5442" + " " + "w-full px-6 py-4 bg-white/10 border-2 border-green-500/30 rounded-2xl text-white placeholder-green-300/50 focus:border-green-500 focus:ring-4 focus:ring-green-500/20 outline-none transition-all"
+                                                        className: "jsx-194316a312e18de6" + " " + "w-full px-6 py-4 bg-white/10 border-2 border-green-500/30 rounded-2xl text-white placeholder-green-300/50 focus:border-green-500 focus:ring-4 focus:ring-green-500/20 outline-none transition-all"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/contact/page.tsx",
                                                         lineNumber: 138,
@@ -509,10 +509,10 @@ function ContactPage() {
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "jsx-501f2647c29e5442",
+                                                className: "jsx-194316a312e18de6",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                                        className: "jsx-501f2647c29e5442" + " " + "block text-green-200 font-semibold mb-3 text-lg",
+                                                        className: "jsx-194316a312e18de6" + " " + "block text-green-200 font-semibold mb-3 text-lg",
                                                         children: "Your Message"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/contact/page.tsx",
@@ -527,7 +527,7 @@ function ContactPage() {
                                                             }),
                                                         placeholder: "Describe the crop disease issue or question...",
                                                         required: true,
-                                                        className: "jsx-501f2647c29e5442" + " " + "w-full px-6 py-4 bg-white/10 border-2 border-green-500/30 rounded-2xl text-white placeholder-green-300/50 focus:border-green-500 focus:ring-4 focus:ring-green-500/20 outline-none transition-all min-h-[180px] resize-none"
+                                                        className: "jsx-194316a312e18de6" + " " + "w-full px-6 py-4 bg-white/10 border-2 border-green-500/30 rounded-2xl text-white placeholder-green-300/50 focus:border-green-500 focus:ring-4 focus:ring-green-500/20 outline-none transition-all min-h-[180px] resize-none"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/contact/page.tsx",
                                                         lineNumber: 150,
@@ -542,9 +542,9 @@ function ContactPage() {
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                 type: "submit",
                                                 disabled: isSubmitting,
-                                                className: "jsx-501f2647c29e5442" + " " + "w-full bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-500 hover:to-emerald-500 text-white font-bold py-5 rounded-2xl transition-all duration-300 flex items-center justify-center gap-3 shadow-xl hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none",
+                                                className: "jsx-194316a312e18de6" + " " + "w-full bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-500 hover:to-emerald-500 text-white font-bold py-5 rounded-2xl transition-all duration-300 flex items-center justify-center gap-3 shadow-xl hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none",
                                                 children: isSubmitting ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "jsx-501f2647c29e5442" + " " + "w-7 h-7 border-4 border-white border-t-transparent rounded-full animate-spin"
+                                                    className: "jsx-194316a312e18de6" + " " + "w-7 h-7 border-4 border-white border-t-transparent rounded-full animate-spin"
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/contact/page.tsx",
                                                     lineNumber: 165,
@@ -559,7 +559,7 @@ function ContactPage() {
                                                             columnNumber: 23
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            className: "jsx-501f2647c29e5442" + " " + "text-lg",
+                                                            className: "jsx-194316a312e18de6" + " " + "text-lg",
                                                             children: "Send Message"
                                                         }, void 0, false, {
                                                             fileName: "[project]/app/contact/page.tsx",
@@ -586,7 +586,7 @@ function ContactPage() {
                                 columnNumber: 13
                             }, this),
                             activeTab === 'contact' && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "jsx-501f2647c29e5442" + " " + "space-y-6 animate-slideUp",
+                                className: "jsx-194316a312e18de6" + " " + "space-y-6 animate-slideUp",
                                 children: [
                                     [
                                         {
@@ -614,12 +614,12 @@ function ContactPage() {
                                             style: {
                                                 animationDelay: `${idx * 150}ms`
                                             },
-                                            className: "jsx-501f2647c29e5442" + " " + "bg-white/5 backdrop-blur-sm rounded-3xl shadow-xl p-8 transform transition-all duration-500 hover:scale-105 hover:shadow-2xl border border-green-500/20 cursor-pointer group",
+                                            className: "jsx-194316a312e18de6" + " " + "bg-white/5 backdrop-blur-sm rounded-3xl shadow-xl p-8 transform transition-all duration-500 hover:scale-105 hover:shadow-2xl border border-green-500/20 cursor-pointer group",
                                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "jsx-501f2647c29e5442" + " " + "flex items-start gap-6",
+                                                className: "jsx-194316a312e18de6" + " " + "flex items-start gap-6",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "jsx-501f2647c29e5442" + " " + `bg-gradient-to-br ${contact.gradient} p-5 rounded-2xl shadow-lg transform transition-all duration-300 group-hover:scale-110 group-hover:rotate-6`,
+                                                        className: "jsx-194316a312e18de6" + " " + `bg-gradient-to-br ${contact.gradient} p-5 rounded-2xl shadow-lg transform transition-all duration-300 group-hover:scale-110 group-hover:rotate-6`,
                                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(contact.icon, {
                                                             className: "w-10 h-10 text-white"
                                                         }, void 0, false, {
@@ -633,10 +633,10 @@ function ContactPage() {
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "jsx-501f2647c29e5442" + " " + "flex-1",
+                                                        className: "jsx-194316a312e18de6" + " " + "flex-1",
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                                                className: "jsx-501f2647c29e5442" + " " + "text-2xl font-bold text-white mb-2 group-hover:text-green-300 transition-colors",
+                                                                className: "jsx-194316a312e18de6" + " " + "text-2xl font-bold text-white mb-2 group-hover:text-green-300 transition-colors",
                                                                 children: contact.title
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/contact/page.tsx",
@@ -644,7 +644,7 @@ function ContactPage() {
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                                className: "jsx-501f2647c29e5442" + " " + "text-xl text-green-300 font-semibold mb-1",
+                                                                className: "jsx-194316a312e18de6" + " " + "text-xl text-green-300 font-semibold mb-1",
                                                                 children: contact.info
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/contact/page.tsx",
@@ -652,10 +652,10 @@ function ContactPage() {
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                                className: "jsx-501f2647c29e5442" + " " + "text-green-400/70 flex items-center gap-2",
+                                                                className: "jsx-194316a312e18de6" + " " + "text-green-400/70 flex items-center gap-2",
                                                                 children: [
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                        className: "jsx-501f2647c29e5442" + " " + "w-2 h-2 bg-green-400 rounded-full animate-pulse"
+                                                                        className: "jsx-194316a312e18de6" + " " + "w-2 h-2 bg-green-400 rounded-full animate-pulse"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/app/contact/page.tsx",
                                                                         lineNumber: 216,
@@ -686,10 +686,10 @@ function ContactPage() {
                                             columnNumber: 17
                                         }, this)),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "jsx-501f2647c29e5442" + " " + "bg-gradient-to-r from-red-600/30 to-orange-600/30 rounded-3xl shadow-2xl p-8 text-white transform hover:scale-105 transition-all duration-300 border border-red-500/30",
+                                        className: "jsx-194316a312e18de6" + " " + "bg-gradient-to-r from-red-600/30 to-orange-600/30 rounded-3xl shadow-2xl p-8 text-white transform hover:scale-105 transition-all duration-300 border border-red-500/30",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "jsx-501f2647c29e5442" + " " + "flex items-center gap-4 mb-4",
+                                                className: "jsx-194316a312e18de6" + " " + "flex items-center gap-4 mb-4",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$circle$2d$alert$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__AlertCircle$3e$__["AlertCircle"], {
                                                         className: "w-12 h-12 animate-pulse text-red-300"
@@ -699,7 +699,7 @@ function ContactPage() {
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                                        className: "jsx-501f2647c29e5442" + " " + "text-2xl font-bold",
+                                                        className: "jsx-194316a312e18de6" + " " + "text-2xl font-bold",
                                                         children: "Urgent Disease Outbreak?"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/contact/page.tsx",
@@ -713,7 +713,7 @@ function ContactPage() {
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                className: "jsx-501f2647c29e5442" + " " + "text-lg mb-4 text-red-100",
+                                                className: "jsx-194316a312e18de6" + " " + "text-lg mb-4 text-red-100",
                                                 children: "For critical crop disease emergencies affecting large areas"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/contact/page.tsx",
@@ -721,7 +721,7 @@ function ContactPage() {
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                className: "jsx-501f2647c29e5442" + " " + "text-2xl font-bold text-red-200",
+                                                className: "jsx-194316a312e18de6" + " " + "text-2xl font-bold text-red-200",
                                                 children: "📞 Emergency Hotline: +1 (555) 911-CROP"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/contact/page.tsx",
@@ -741,13 +741,13 @@ function ContactPage() {
                                 columnNumber: 13
                             }, this),
                             activeTab === 'faq' && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "jsx-501f2647c29e5442" + " " + "bg-white/5 backdrop-blur-sm rounded-3xl shadow-2xl p-8 md:p-12 border border-green-500/20 animate-slideUp",
+                                className: "jsx-194316a312e18de6" + " " + "bg-white/5 backdrop-blur-sm rounded-3xl shadow-2xl p-8 md:p-12 border border-green-500/20 animate-slideUp",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                        className: "jsx-501f2647c29e5442" + " " + "text-3xl font-bold text-white mb-10 flex items-center gap-4",
+                                        className: "jsx-194316a312e18de6" + " " + "text-3xl font-bold text-white mb-10 flex items-center gap-4",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "jsx-501f2647c29e5442" + " " + "p-3 bg-gradient-to-br from-green-600 to-emerald-600 rounded-2xl",
+                                                className: "jsx-194316a312e18de6" + " " + "p-3 bg-gradient-to-br from-green-600 to-emerald-600 rounded-2xl",
                                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$circle$2d$alert$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__AlertCircle$3e$__["AlertCircle"], {
                                                     className: "w-8 h-8 text-white"
                                                 }, void 0, false, {
@@ -768,16 +768,16 @@ function ContactPage() {
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "jsx-501f2647c29e5442" + " " + "space-y-5",
+                                        className: "jsx-194316a312e18de6" + " " + "space-y-5",
                                         children: faqs.map((faq, idx)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "jsx-501f2647c29e5442" + " " + "border-2 border-green-500/20 rounded-2xl overflow-hidden transition-all duration-300 hover:border-green-500/40 hover:shadow-lg bg-green-950/30",
+                                                className: "jsx-194316a312e18de6" + " " + "border-2 border-green-500/20 rounded-2xl overflow-hidden transition-all duration-300 hover:border-green-500/40 hover:shadow-lg bg-green-950/30",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                         onClick: ()=>setOpenFaq(openFaq === idx ? null : idx),
-                                                        className: "jsx-501f2647c29e5442" + " " + "w-full px-8 py-6 flex items-center justify-between text-left hover:bg-green-500/10 transition-all duration-300 group",
+                                                        className: "jsx-194316a312e18de6" + " " + "w-full px-8 py-6 flex items-center justify-between text-left hover:bg-green-500/10 transition-all duration-300 group",
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                className: "jsx-501f2647c29e5442" + " " + "font-bold text-white text-lg pr-4 group-hover:text-green-300 transition-colors",
+                                                                className: "jsx-194316a312e18de6" + " " + "font-bold text-white text-lg pr-4 group-hover:text-green-300 transition-colors",
                                                                 children: faq.q
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/contact/page.tsx",
@@ -798,9 +798,9 @@ function ContactPage() {
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "jsx-501f2647c29e5442" + " " + `transition-all duration-500 ease-in-out ${openFaq === idx ? 'max-h-64 opacity-100' : 'max-h-0 opacity-0'} overflow-hidden`,
+                                                        className: "jsx-194316a312e18de6" + " " + `transition-all duration-500 ease-in-out ${openFaq === idx ? 'max-h-64 opacity-100' : 'max-h-0 opacity-0'} overflow-hidden`,
                                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                            className: "jsx-501f2647c29e5442" + " " + "px-8 pb-6 text-green-200 leading-relaxed text-base border-t-2 border-green-500/10 pt-4",
+                                                            className: "jsx-194316a312e18de6" + " " + "px-8 pb-6 text-green-200 leading-relaxed text-base border-t-2 border-green-500/10 pt-4",
                                                             children: faq.a
                                                         }, void 0, false, {
                                                             fileName: "[project]/app/contact/page.tsx",
@@ -842,8 +842,8 @@ function ContactPage() {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$styled$2d$jsx$2f$style$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                id: "501f2647c29e5442",
-                children: "@keyframes fadeIn{0%{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)}}@keyframes slideUp{0%{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}@keyframes slideIn{0%{opacity:0;transform:translate(-20px)}to{opacity:1;transform:translate(0)}}@keyframes bounce-slow{0%,to{transform:translateY(0)}50%{transform:translateY(-10px)}}.animate-fadeIn.jsx-501f2647c29e5442{animation:.6s ease-out fadeIn}.animate-slideUp.jsx-501f2647c29e5442{animation:.6s ease-out slideUp}.animate-slideIn.jsx-501f2647c29e5442{animation:.5s ease-out slideIn}.animate-bounce-slow.jsx-501f2647c29e5442{animation:2s ease-in-out infinite bounce-slow}"
+                id: "194316a312e18de6",
+                children: "@keyframes fadeIn{0%{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)}}@keyframes slideUp{0%{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}@keyframes slideIn{0%{opacity:0;transform:translate(-20px)}to{opacity:1;transform:translate(0)}}@keyframes bounce-slow{0%,to{transform:translateY(0)}50%{transform:translateY(-10px)}}.animate-fadeIn.jsx-194316a312e18de6{animation:.6s ease-out fadeIn}.animate-slideUp.jsx-194316a312e18de6{animation:.6s ease-out slideUp}.animate-slideIn.jsx-194316a312e18de6{animation:.5s ease-out slideIn}.animate-bounce-slow.jsx-194316a312e18de6{animation:2s ease-in-out infinite bounce-slow}"
             }, void 0, false, void 0, this)
         ]
     }, void 0, true, {
